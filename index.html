@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dikdik Musfar | Data &amp; Business Intelligence Analyst</title>
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dikdikmusfarp.github.io/portfolio-data-analyst/">
+    <meta property="og:title" content="Dikdik Musfar | Data &amp; Business Intelligence Analyst">
+    <meta property="og:description" content="Data &amp; BI analyst, 4+ years in banking, FMCG and the public sector. Numbers that reconcile to the ledger, dashboards leaders actually use, and LLM-written daily insights.">
+    <meta property="og:image" content="https://dikdikmusfarp.github.io/portfolio-data-analyst/assets/images/profile/Dikdik.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dikdik Musfar | Data &amp; Business Intelligence Analyst">
+    <meta name="twitter:description" content="Data &amp; BI analyst, 4+ years in banking, FMCG and the public sector. Numbers that reconcile to the ledger, dashboards leaders actually use, and LLM-written daily insights.">
+    <meta name="twitter:image" content="https://dikdikmusfarp.github.io/portfolio-data-analyst/assets/images/profile/Dikdik.png">
+    <meta name="description" content="Portfolio of Dikdik Musfar, Data &amp; Business Intelligence Analyst with 4+ years in banking, FMCG and the public sector: finance-grade reconciliation, executive dashboards and LLM-powered analytics with SQL, dbt, AWS Redshift and Power BI.">
+
+    <script>
+        // Apply the saved theme before first paint (default: dark)
+        document.documentElement.classList.add('js');
+        try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.remove('dark'); } catch (e) {}
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/motion.css">
+    <script src="assets/js/motion.js" defer></script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-300 antialiased selection:bg-accent-200 dark:selection:bg-accent-500/30 selection:text-accent-900 dark:selection:text-accent-200 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-slate-900 dark:text-white tracking-tight"><span data-fx-decode class="inline-block">Dikdik</span> <span data-fx-decode class="inline-block accent-word text-[1.15em]">Musfar</span></a>
+            
+            <div class="flex items-center gap-3">
+                <!-- Desktop Nav -->
+                <div data-fx-nav class="relative hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
+                    <a data-fx-nav-item="#about" href="#about" class="px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">About</a>
+
+                    <!-- Projects Dropdown -->
+                    <div class="relative" id="nav-projects-wrapper">
+                        <button id="nav-projects-btn" data-fx-nav-item="#projects" class="flex items-center gap-1 px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">
+                            Projects
+                            <svg class="w-3.5 h-3.5 mt-0.5 transition-transform duration-200" id="nav-projects-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div id="nav-projects-menu" class="hidden absolute top-full left-0 mt-2 w-44 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-lg dark:shadow-[0_8px_24px_rgba(0,0,0,0.4)] overflow-hidden z-50">
+                            <a href="#projects" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition">Featured Projects</a>
+                            <a href="projects.html" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition border-t border-slate-100 dark:border-slate-700">All Projects</a>
+                        </div>
+                    </div>
+
+                    <a data-fx-nav-item="#skills" href="#skills" class="px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">Skills</a>
+                    <a data-fx-nav-item="#experience" href="#experience" class="px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">Experience</a>
+
+                    <!-- More Dropdown -->
+                    <div class="relative" id="nav-more-wrapper">
+                        <button id="nav-more-btn" data-fx-nav-item="#certifications,#testimonials,#education,#social-impact" class="flex items-center gap-1 px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">
+                            More
+                            <svg class="w-3.5 h-3.5 mt-0.5 transition-transform duration-200" id="nav-more-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div id="nav-more-menu" class="hidden absolute top-full right-0 mt-2 w-44 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-lg dark:shadow-[0_8px_24px_rgba(0,0,0,0.4)] overflow-hidden z-50">
+                            <a href="#certifications" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition">Certifications</a>
+                            <a href="#testimonials" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition border-t border-slate-100 dark:border-slate-700">Testimonials</a>
+                            <a href="#social-impact" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition border-t border-slate-100 dark:border-slate-700">Social Impact</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" type="button" aria-label="Toggle light and dark mode" class="flex items-center gap-2 h-9 px-3 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-sm font-medium hover:ring-2 hover:ring-accent-500 dark:hover:ring-accent-400 transition">
+                    <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    <svg class="w-4 h-4 block dark:hidden text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+                    <span class="hidden sm:inline"><span class="dark:hidden">Dark Mode</span><span class="hidden dark:inline">Light Mode</span></span>
+                </button>
+
+                <!-- Mobile Hamburger -->
+                <button id="mobile-menu-btn" class="md:hidden flex items-center justify-center w-9 h-9 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                    <svg id="hamburger-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    <svg id="close-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-1">
+                <a href="#about" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">About</a>
+                <a href="#projects" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Featured Projects</a>
+                <a href="projects.html" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">All Projects</a>
+                <a href="#skills" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Skills</a>
+                <a href="#experience" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Experience</a>
+                <div class="border-t border-slate-100 dark:border-slate-800 my-1"></div>
+                <a href="#certifications" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Certifications</a>
+                <a href="#testimonials" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Testimonials</a>
+                <a href="#social-impact" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Social Impact</a>
+                <div class="border-t border-slate-200 dark:border-slate-800 mt-2 pt-3 flex gap-3">
+                    <a href="mailto:dikdikmusfar@gmail.com" class="flex-1 text-center px-4 py-2.5 bg-accent-600 dark:bg-accent-500 text-white dark:text-slate-900 text-sm font-bold rounded-lg hover:bg-accent-700 dark:hover:bg-accent-400 transition">Email Me</a>
+                    <a href="https://www.linkedin.com/in/dikdikmusfar/" target="_blank" class="flex-1 text-center px-4 py-2.5 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-white text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 hover:border-accent-500 dark:hover:border-accent-400 transition">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" data-fx-hero class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12">
+            <!-- Text Content -->
+            <div class="flex-1 space-y-6 text-center md:text-left">
+                <div data-fx-decode class="inline-block max-w-full px-4 py-1.5 bg-accent-100 dark:bg-accent-900/30 border border-accent-200 dark:border-accent-500/30 text-accent-800 dark:text-accent-400 font-semibold text-sm rounded-full transition-colors duration-300">
+                    Data &amp; BI Analyst · Analytics Engineering · Applied AI
+                </div>
+                <h1 data-fx-split class="text-5xl md:text-6xl font-extrabold text-slate-900 dark:text-white leading-tight transition-colors duration-300">
+                    Numbers finance trusts. Dashboards leaders <span class="accent-word">actually use.</span>
+                </h1>
+                <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl mx-auto md:mx-0 transition-colors duration-300">
+                    4+ years across banking, FMCG and the public sector, owning the whole chain: SQL and dbt pipelines, reconciliation to the ERP ledger, dashboards, and LLM-written insights every morning. Latest build: a cost-per-menu engine, live in two countries, that cut the gap to ERP actuals by 94%.
+                </p>
+
+                <!-- Stats Bar -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 max-w-2xl mx-auto md:mx-0">
+                    <div class="text-center md:text-left">
+                        <div class="text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums"><span data-fx-count="4">4</span><span class="text-accent-600 dark:text-accent-400">+</span></div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Years of experience</div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <div class="text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums"><span data-fx-count="23">23</span><span class="text-accent-600 dark:text-accent-400">+</span></div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Projects shipped</div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <div class="text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums"><span data-fx-count="1000">1k</span><span class="text-accent-600 dark:text-accent-400">+</span></div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Bank branches served</div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <div class="text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums"><span data-fx-count="4500">4.5k</span><span class="text-accent-600 dark:text-accent-400">+</span></div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Schools on my platform</div>
+                    </div>
+                </div>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
+                    <a data-fx-magnetic href="mailto:dikdikmusfar@gmail.com" class="px-6 py-3 bg-accent-600 dark:bg-accent-500 text-white dark:text-slate-900 font-bold rounded-lg hover:bg-accent-700 dark:hover:bg-accent-400 transition shadow-lg shadow-accent-200 dark:shadow-[0_0_15px_rgba(163,148,255,0.4)]">
+                        Email Me
+                    </a>
+                    <a data-fx-magnetic href="https://www.linkedin.com/in/dikdikmusfar/" target="_blank" class="px-6 py-3 bg-white dark:bg-slate-800 text-slate-700 dark:text-white font-semibold rounded-lg border border-slate-300 dark:border-slate-700 hover:border-accent-500 dark:hover:border-accent-400 transition shadow-sm">
+                        LinkedIn
+                    </a>
+                    <span class="px-2 py-3 text-slate-500 dark:text-slate-400 font-medium flex items-center gap-1.5 transition-colors duration-300">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        Bandung, Indonesia
+                    </span>
+                </div>
+            </div>
+            
+            <!-- Profile Photo: cutout with no background; charts fan out from behind it on hover (tap on touch) -->
+            <figure class="fx-portrait w-60 md:w-80 lg:w-[22rem] shrink-0">
+                <div class="fx-portrait-stage">
+                    <div class="fx-charts" aria-hidden="true">
+                        <div class="fx-chart" style="--w:26; --x:-37; --y:-53; --r:-6deg; --i:0">
+                            <small>Mix</small>
+                            <svg viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="7" transform="rotate(-90 20 20)"><circle class="fx-cg" cx="20" cy="20" r="14"/><circle class="fx-c1" cx="20" cy="20" r="14" stroke-dasharray="40 88"/><circle class="fx-c2" cx="20" cy="20" r="14" stroke-dasharray="24 88" stroke-dashoffset="-42"/></g></svg>
+                        </div>
+                        <div class="fx-chart" style="--w:46; --x:45; --y:-45; --r:5deg; --i:1">
+                            <small>Trend</small>
+                            <svg viewBox="0 0 100 48"><g class="fx-cg" stroke="currentColor" stroke-width=".8"><line x1="0" y1="12" x2="100" y2="12"/><line x1="0" y1="24" x2="100" y2="24"/><line x1="0" y1="36" x2="100" y2="36"/></g><path class="fx-c1" fill="currentColor" fill-opacity=".16" d="M0 40L12 34L24 36L36 26L48 29L60 18L72 21L84 10L100 6V48H0Z"/><polyline class="fx-c1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="0,40 12,34 24,36 36,26 48,29 60,18 72,21 84,10 100,6"/><polyline class="fx-c2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" points="0,45 12,41 24,42 36,36 48,37 60,31 72,32 84,25 100,22"/></svg>
+                        </div>
+                        <div class="fx-chart" style="--w:40; --x:-41; --y:-11; --r:-4deg; --i:2">
+                            <small>Segments</small>
+                            <svg viewBox="0 0 100 50"><g class="fx-c1" fill="currentColor"><rect x="2" y="32" width="10" height="18" rx="1.5"/><rect x="16" y="24" width="10" height="26" rx="1.5"/><rect x="30" y="28" width="10" height="22" rx="1.5"/><rect x="44" y="16" width="10" height="34" rx="1.5"/><rect x="58" y="20" width="10" height="30" rx="1.5"/><rect x="72" y="8" width="10" height="42" rx="1.5"/></g><rect class="fx-c2" fill="currentColor" x="86" y="3" width="10" height="47" rx="1.5"/></svg>
+                        </div>
+                        <div class="fx-chart" style="--w:36; --x:49; --y:1; --r:4deg; --i:3">
+                            <small>MoM</small>
+                            <svg viewBox="0 0 100 34"><rect class="fx-ct" fill="currentColor" x="0" y="2" width="44" height="12" rx="3"/><rect class="fx-c4" fill="currentColor" fill-opacity=".18" x="0" y="22" width="26" height="11" rx="5.5"/><path class="fx-c4" fill="currentColor" d="M7 30.5l4-5.5 4 5.5z"/><polyline class="fx-c2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="54,30 62,25 70,27 78,16 86,19 98,5"/></svg>
+                        </div>
+                        <div class="fx-chart" style="--w:34; --x:-43; --y:27; --r:-3deg; --i:4">
+                            <small>Correlation</small>
+                            <svg viewBox="0 0 100 60"><line class="fx-c2" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3" x1="4" y1="54" x2="96" y2="8"/><g class="fx-c1" fill="currentColor"><circle cx="8" cy="50" r="3"/><circle cx="18" cy="42" r="3"/><circle cx="26" cy="47" r="3"/><circle cx="36" cy="36" r="3"/><circle cx="44" cy="40" r="3"/><circle cx="52" cy="28" r="3"/><circle cx="62" cy="31" r="3"/><circle cx="70" cy="20" r="3"/><circle cx="80" cy="22" r="3"/><circle cx="90" cy="12" r="3"/></g></svg>
+                        </div>
+                        <div class="fx-chart" style="--w:36; --x:45; --y:35; --r:6deg; --i:5">
+                            <small>Variance</small>
+                            <svg viewBox="0 0 100 50"><rect class="fx-c1" fill="currentColor" x="2" y="6" width="13" height="44" rx="1.5"/><rect class="fx-c3" fill="currentColor" x="19" y="6" width="13" height="14" rx="1.5"/><rect class="fx-c3" fill="currentColor" x="36" y="20" width="13" height="8" rx="1.5"/><rect class="fx-c4" fill="currentColor" x="53" y="22" width="13" height="6" rx="1.5"/><rect class="fx-c3" fill="currentColor" x="70" y="22" width="13" height="6" rx="1.5"/><rect class="fx-c2" fill="currentColor" x="87" y="28" width="13" height="22" rx="1.5"/></svg>
+                        </div>
+                    </div>
+                    <img src="assets/images/profile/Dikdik.png" alt="Dikdik Musfar" width="640" height="800" class="fx-portrait-img">
+                </div>
+                <figcaption class="fx-portrait-cap"><span>Fig. 01<span class="hidden sm:inline"> — Dikdik Musfar</span></span><span>6.91°S 107.61°E</span></figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Key Projects Portfolio -->
+    <section id="projects" class="py-20 px-4 border-y border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4 transition-colors duration-300">Featured <span class="accent-word">Projects</span></h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg transition-colors duration-300">Each one starts with a business problem and ends with a measured result.</p>
+            </div>
+
+            <!-- ── FEATURED HIGHLIGHTS ── -->
+            <div class="mb-16">
+                <div class="flex items-center gap-3 mb-8">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-bold uppercase tracking-widest rounded-full border border-amber-200 dark:border-amber-500/30"><svg class="w-3 h-3" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg> Featured</span>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">Highlight Projects</h3>
+                </div>
+
+                <div class="space-y-8" data-fx-spot-group>
+
+                    <!-- FEATURED 1: Bullion Bank Analytics -->
+                    <div data-fx-reveal data-fx-tilt class="fx-spot group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col hover:border-amber-400 dark:hover:border-amber-500/50 dark:hover:shadow-[0_15px_40px_rgba(251,191,36,0.15)] lg:flex-row">
+                        <div class="lg:w-2/5 h-56 lg:h-auto bg-gradient-to-br from-amber-100 to-yellow-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex-shrink-0 flex items-center justify-center">
+                            <img loading="lazy" src="assets/images/projects/project-bullion.jpg" alt="Bullion Bank Analytics dashboard (data blurred)" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                            <div class="absolute inset-0 bg-gradient-to-r from-transparent to-white/10 dark:to-slate-800/20 pointer-events-none"></div>
+                            <div class="absolute top-4 left-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-500/90 text-white text-xs font-bold uppercase tracking-wider rounded-full backdrop-blur-sm shadow"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg> Indonesia First</span>
+                            </div>
+                            <div class="absolute bottom-3 right-3">
+                                <span class="inline-flex items-center gap-1 px-2 py-0.5 bg-slate-900/75 text-white text-[11px] font-medium rounded-full backdrop-blur-sm"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg> Data blurred for confidentiality</span>
+                            </div>
+                        </div>
+                        <div class="flex-1 p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <div class="mb-3">
+                                    <p class="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-widest mb-1">Bank Syariah Indonesia</p>
+                                    <h4 class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">Bullion Bank Analytics</h4>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                    Top management asked for it with a two-month deadline and no prior reference anywhere in the market. I delivered the <strong class="text-slate-800 dark:text-white">first gold banking analytics dashboard in Indonesia</strong> end to end: product performance, customer segmentation and recommendations ready for the executive meeting.
+                                </p>
+                                <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-6">
+                                    <div class="bg-amber-50 dark:bg-amber-900/20 border-amber-200 dark:border-amber-500/30 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-amber-600 dark:text-amber-400">C-suite</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Commissioned by top management</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white">2 mo</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">End-to-end delivery</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white">1st</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Gold BI dashboard in Indonesia</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Big Data · Hadoop</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Power BI</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Customer Segmentation</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Impala · SQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FEATURED 2: Nabati Product DNA Design System -->
+                    <div data-fx-reveal data-fx-tilt class="fx-spot group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col hover:border-accent-400 dark:hover:border-accent-500/50 dark:hover:shadow-[0_15px_40px_rgba(163,148,255,0.15)] lg:flex-row-reverse">
+                        <a href="assets/images/projects/project-nabati-dna.jpg" target="_blank" rel="noopener" aria-label="Open the full Product DNA infographic" class="block lg:w-2/5 h-72 lg:h-auto relative overflow-hidden flex-shrink-0 bg-slate-800">
+                            <img loading="lazy" src="assets/images/projects/project-nabati-dna.jpg" alt="Infographic: the problems before and the results after the Nabati Product DNA Design System" class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                            <div class="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-slate-900/85 to-transparent pointer-events-none"></div>
+                            <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-slate-900/90 to-transparent pointer-events-none"></div>
+                            <div class="absolute top-4 left-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-accent-600/90 text-white text-xs font-bold uppercase tracking-wider rounded-full backdrop-blur-sm shadow"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg> Probation Initiative</span>
+                            </div>
+                            <span class="absolute bottom-4 left-4 inline-flex items-center gap-1.5 text-xs font-semibold text-white"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg> View full infographic</span>
+                        </a>
+                        <div class="flex-1 p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <div class="mb-3">
+                                    <p class="text-xs font-bold text-accent-600 dark:text-accent-400 uppercase tracking-widest mb-1">PT Kaldu Sari Nabati Indonesia</p>
+                                    <h4 class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">Nabati Product DNA Design System</h4>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                    Every BI developer built dashboards in their own style, so users faced high cognitive load and zero visual consistency. On my own initiative during probation, I built <strong class="text-slate-800 dark:text-white">Nabati's first BI design system</strong>: themes, templates, color, and formatting rules grounded in Nabati's product identity.
+                                </p>
+                                <ul class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed mb-5 space-y-1.5 ml-1">
+                                    <li class="flex gap-2"><span class="text-accent-500 dark:text-accent-500 font-bold shrink-0">→</span> Standardized color palette, typography, and layout grids</li>
+                                    <li class="flex gap-2"><span class="text-accent-500 dark:text-accent-500 font-bold shrink-0">→</span> Reusable JSON templates, so new dashboards never start from a blank canvas</li>
+                                </ul>
+                                <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-6">
+                                    <div class="bg-accent-50 dark:bg-accent-900/20 border-accent-200 dark:border-accent-500/30 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-accent-600 dark:text-accent-400">-30%</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Development cycle time</div>
+                                    </div>
+                                    <div class="bg-accent-50 dark:bg-accent-900/20 border-accent-200 dark:border-accent-500/30 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-accent-600 dark:text-accent-400">-50%</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Visual revision requests</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white"><span class="inline-flex h-7 sm:h-8 items-center"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg></span></div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Adopted company-wide</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Power BI</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Design System</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">JSON Templates</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">UX / Cognitive Load</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FEATURED 3: RKI KPI OPS -->
+                    <div data-fx-reveal data-fx-tilt class="fx-spot group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col hover:border-emerald-400 dark:hover:border-emerald-500/50 dark:hover:shadow-[0_15px_40px_rgba(16,185,129,0.15)] lg:flex-row">
+                        <div class="lg:w-2/5 relative flex-shrink-0 flex flex-col justify-center bg-gradient-to-br from-emerald-50 to-teal-100 dark:from-slate-900 dark:to-slate-800 border-b lg:border-b-0 lg:border-r border-slate-200 dark:border-slate-700 px-6 sm:px-8 pt-14 pb-6">
+                            <div class="absolute top-4 left-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-600/90 text-white text-xs font-bold uppercase tracking-wider rounded-full backdrop-blur-sm shadow"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg> LLM-Powered</span>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-emerald-700 dark:text-emerald-400 mb-5">Automated daily pipeline</p>
+                            <ol data-fx-pipe>
+                                <li class="relative flex gap-4 pb-4">
+                                    <span class="absolute left-4 top-9 bottom-0 w-px -translate-x-1/2 bg-emerald-300 dark:bg-emerald-800" aria-hidden="true"></span>
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-600 text-emerald-700 dark:text-emerald-400 text-xs font-bold">1</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Pull</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">SQL pulls the latest KPIs from Redshift</p>
+                                    </div>
+                                </li>
+                                <li class="relative flex gap-4 pb-4">
+                                    <span class="absolute left-4 top-9 bottom-0 w-px -translate-x-1/2 bg-emerald-300 dark:bg-emerald-800" aria-hidden="true"></span>
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-600 text-emerald-700 dark:text-emerald-400 text-xs font-bold">2</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Analyze</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">LLM compares every metric across outlets and periods, insights saved to Redshift</p>
+                                    </div>
+                                </li>
+                                <li class="relative flex gap-4 pb-4">
+                                    <span class="absolute left-4 top-9 bottom-0 w-px -translate-x-1/2 bg-emerald-300 dark:bg-emerald-800" aria-hidden="true"></span>
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-600 text-emerald-700 dark:text-emerald-400 text-xs font-bold">3</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Report</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">A second LLM call turns the insights into a styled HTML report</p>
+                                    </div>
+                                </li>
+                                <li class="relative flex gap-4 pb-4">
+                                    <span class="absolute left-4 top-9 bottom-0 w-px -translate-x-1/2 bg-emerald-300 dark:bg-emerald-800" aria-hidden="true"></span>
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-600 text-emerald-700 dark:text-emerald-400 text-xs font-bold">4</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Refresh</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">Power BI refreshes and renders the AI-written report</p>
+                                    </div>
+                                </li>
+                                <li class="relative flex gap-4">
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-600 text-emerald-700 dark:text-emerald-400 text-xs font-bold">5</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Deliver</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">PDF sent to every level, CEO to outlet manager, every morning</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                        <div class="flex-1 p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <div class="mb-3">
+                                    <p class="text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-widest mb-1">PT Kaldu Sari Nabati Indonesia</p>
+                                    <h4 class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">RKI KPI Ops</h4>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                    Three earlier projects unified into one QSR operations intelligence platform covering every outlet KPI. What sets it apart is the <strong class="text-slate-800 dark:text-white">LLM integration powered by LM Studio</strong>: the model compares each metric across outlets and periods, writes the insight narrative, and the finished report reaches every manager each morning.
+                                </p>
+                                <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-6">
+                                    <div class="bg-emerald-50 dark:bg-emerald-900/20 border-emerald-200 dark:border-emerald-500/30 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">T+0</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Same-day insight delivery</div>
+                                    </div>
+                                    <div class="bg-emerald-50 dark:bg-emerald-900/20 border-emerald-200 dark:border-emerald-500/30 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">CEO→</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Auto-delivered to all management layers</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white">LLM</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">AI-generated action insights</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">AWS Redshift</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Power BI</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">LLM Integration</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">PDF Automation</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">dbt · Airflow</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FEATURED 4: Sentinel P&L -->
+                    <div data-fx-reveal data-fx-tilt class="fx-spot group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col hover:border-rose-400 dark:hover:border-rose-500/50 dark:hover:shadow-[0_15px_40px_rgba(244,63,94,0.15)] lg:flex-row-reverse">
+                        <div class="lg:w-2/5 h-56 lg:h-auto bg-gradient-to-br from-rose-100 to-red-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex-shrink-0 flex items-center justify-center">
+                            <img loading="lazy" src="assets/images/projects/project-sentinel.jpg" alt="Sentinel P&amp;L dashboard (data blurred)" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                            <div class="absolute top-4 left-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-rose-600/90 text-white text-xs font-bold uppercase tracking-wider rounded-full backdrop-blur-sm shadow"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> Cross-Team Collab</span>
+                            </div>
+                            <div class="absolute bottom-3 right-3">
+                                <span class="inline-flex items-center gap-1 px-2 py-0.5 bg-slate-900/75 text-white text-[11px] font-medium rounded-full backdrop-blur-sm"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg> Data blurred for confidentiality</span>
+                            </div>
+                        </div>
+                        <div class="flex-1 p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <div class="mb-3">
+                                    <p class="text-xs font-bold text-rose-600 dark:text-rose-400 uppercase tracking-widest mb-1">PT Kaldu Sari Nabati Indonesia</p>
+                                    <h4 class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">Sentinel — Profit &amp; Loss</h4>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                    Finance used to catch cost anomalies only after the numbers had already moved. Built together with the Finance team, Sentinel monitors every cost element in the P&amp;L and, the moment something looks off, an <strong class="text-slate-800 dark:text-white">LLM writes a specific, data-grounded action recommendation</strong>. Finance gets a starting point, not just a red number.
+                                </p>
+                                <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-6">
+                                    <div class="bg-rose-50 dark:bg-rose-900/20 border-rose-200 dark:border-rose-500/30 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-rose-600 dark:text-rose-400">3x</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Faster anomaly detection</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white">LLM</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Auto-generated action per anomaly</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white">P&amp;L</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Finance-accessible live report</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">AWS Redshift</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">LLM Integration</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Anomaly Detection</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Power BI</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Cross-team Collaboration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FEATURED 5: COGS per Menu Engine -->
+                    <div data-fx-reveal data-fx-tilt class="fx-spot group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col hover:border-teal-400 dark:hover:border-teal-500/50 dark:hover:shadow-[0_15px_40px_rgba(20,184,166,0.15)] lg:flex-row">
+                        <div class="lg:w-2/5 relative flex-shrink-0 flex flex-col justify-center bg-gradient-to-br from-teal-50 to-cyan-100 dark:from-slate-900 dark:to-slate-800 border-b lg:border-b-0 lg:border-r border-slate-200 dark:border-slate-700 px-6 sm:px-8 pt-14 pb-6 [--fx-pipe-rgb:13_148_136] dark:[--fx-pipe-rgb:45_212_191]">
+                            <div class="absolute top-4 left-4">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-teal-600/90 text-white text-xs font-bold uppercase tracking-wider rounded-full backdrop-blur-sm shadow"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg> Finance-Grade</span>
+                            </div>
+                            <p class="text-xs font-bold uppercase tracking-widest text-teal-700 dark:text-teal-400 mb-5">Cost per menu, every day</p>
+                            <ol data-fx-pipe>
+                                <li class="relative flex gap-4 pb-4">
+                                    <span class="absolute left-4 top-9 bottom-0 w-px -translate-x-1/2 bg-teal-300 dark:bg-teal-800" aria-hidden="true"></span>
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-teal-300 dark:border-teal-600 text-teal-700 dark:text-teal-400 text-xs font-bold">1</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Recipe</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">The recipe version valid on the day of sale, rebuilt from the ERP change log</p>
+                                    </div>
+                                </li>
+                                <li class="relative flex gap-4 pb-4">
+                                    <span class="absolute left-4 top-9 bottom-0 w-px -translate-x-1/2 bg-teal-300 dark:bg-teal-800" aria-hidden="true"></span>
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-teal-300 dark:border-teal-600 text-teal-700 dark:text-teal-400 text-xs font-bold">2</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Price</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">That day's moving-average price for every material</p>
+                                    </div>
+                                </li>
+                                <li class="relative flex gap-4 pb-4">
+                                    <span class="absolute left-4 top-9 bottom-0 w-px -translate-x-1/2 bg-teal-300 dark:bg-teal-800" aria-hidden="true"></span>
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-teal-300 dark:border-teal-600 text-teal-700 dark:text-teal-400 text-xs font-bold">3</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Volume</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">Items sold per menu and channel, dine-in and take-away packed differently</p>
+                                    </div>
+                                </li>
+                                <li class="relative flex gap-4">
+                                    <span data-fx-pipe-dot class="relative z-10 flex items-center justify-center w-8 h-8 shrink-0 rounded-full bg-white dark:bg-slate-800 border border-teal-300 dark:border-teal-600 text-teal-700 dark:text-teal-400 text-xs font-bold">4</span>
+                                    <div class="pt-1">
+                                        <p class="text-sm font-semibold text-slate-800 dark:text-white leading-tight">Reconcile</p>
+                                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">Every material tied back to ERP actuals, month by month</p>
+                                    </div>
+                                </li>
+                            </ol>
+                            <div class="mt-6 pt-4 border-t border-teal-200 dark:border-slate-700">
+                                <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">Gap to ERP actuals, per material</p>
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="w-12 shrink-0 text-xs text-slate-500 dark:text-slate-400">Before</span>
+                                    <span class="flex-1 h-2.5 rounded-full bg-rose-100 dark:bg-rose-900/30 overflow-hidden"><span class="block h-full w-full rounded-full bg-rose-400 dark:bg-rose-500"></span></span>
+                                    <span class="w-12 shrink-0 text-right text-xs font-bold tabular-nums text-rose-600 dark:text-rose-400">17.5%</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="w-12 shrink-0 text-xs text-slate-500 dark:text-slate-400">After</span>
+                                    <span class="flex-1 h-2.5 rounded-full bg-teal-100 dark:bg-teal-900/30 overflow-hidden"><span class="block h-full rounded-full bg-teal-500 dark:bg-teal-400" style="width: 6.3%"></span></span>
+                                    <span class="w-12 shrink-0 text-right text-xs font-bold tabular-nums text-teal-700 dark:text-teal-400">1.1%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex-1 p-6 sm:p-8 flex flex-col justify-between">
+                            <div>
+                                <div class="mb-3">
+                                    <p class="text-xs font-bold text-teal-600 dark:text-teal-400 uppercase tracking-widest mb-1">PT Kaldu Sari Nabati Indonesia</p>
+                                    <h4 class="text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">COGS per Menu Engine</h4>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                                    Food cost was tracked as one monthly P&amp;L line, but pricing and menu decisions need it per item. I built a daily engine that applies the recipe valid on the day of sale to that day's material prices and items sold, then <strong class="text-slate-800 dark:text-white">reconciles every material back to ERP actuals</strong>. It now runs for two countries and feeds a dashboard that explains margin moves, flags low-margin menus and projects the current month.
+                                </p>
+                                <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-6">
+                                    <div class="bg-teal-50 dark:bg-teal-900/20 border-teal-200 dark:border-teal-500/30 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-teal-600 dark:text-teal-400">-94%</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Gap to ERP actuals</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white">Daily</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Recipe version per sale date</div>
+                                    </div>
+                                    <div class="bg-slate-50 dark:bg-slate-700/50 border-slate-200 dark:border-slate-600 border rounded-xl px-2 sm:px-4 py-3 text-center">
+                                        <div class="text-xl sm:text-2xl font-extrabold text-slate-700 dark:text-white">2</div>
+                                        <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5 leading-snug">Countries live</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">AWS Redshift</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">dbt · Airflow</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">ERP Reconciliation</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">Cost Analytics</span>
+                                <span class="text-xs bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded">HTML/JS Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a data-fx-magnetic href="projects.html" class="inline-flex items-center gap-2 px-8 py-4 bg-accent-600 dark:bg-accent-500 text-white dark:text-slate-900 font-bold rounded-xl hover:bg-accent-700 dark:hover:bg-accent-400 transition shadow-lg shadow-accent-200 dark:shadow-[0_0_15px_rgba(163,148,255,0.4)]">
+                    View All 23 Projects
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Skills -->
+    <section id="skills" class="py-20 px-4 border-y border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 transition-colors duration-300">
+        <!-- Tools ticker -->
+        <div class="mb-16 -mx-4" role="img" aria-label="Tools: SQL, Python, Power BI, Redshift, dbt, Airflow, Hadoop, Impala, LLM, Azure DevOps, Tableau, Looker">
+        <div class="fx-marquee">
+            <div class="fx-marquee-track">
+                <span class="fx-marquee-item">SQL <small>Expert</small></span>
+                <span class="fx-marquee-item">Python <small>Proficient</small></span>
+                <span class="fx-marquee-item">Power BI <small>Expert</small></span>
+                <span class="fx-marquee-item">Redshift <small>Proficient</small></span>
+                <span class="fx-marquee-item">dbt <small>Proficient</small></span>
+                <span class="fx-marquee-item">Airflow <small>Proficient</small></span>
+            </div>
+        </div>
+        <div class="fx-marquee fx-marquee--reverse">
+            <div class="fx-marquee-track">
+                <span class="fx-marquee-item">Hadoop <small>Proficient</small></span>
+                <span class="fx-marquee-item">Impala <small>Proficient</small></span>
+                <span class="fx-marquee-item">LLM <small>Proficient</small></span>
+                <span class="fx-marquee-item">Azure DevOps <small>Familiar</small></span>
+                <span class="fx-marquee-item">Tableau <small>Familiar</small></span>
+                <span class="fx-marquee-item">Looker <small>Familiar</small></span>
+            </div>
+        </div>
+        </div>
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-10 text-center transition-colors duration-300">Core <span class="accent-word">Competencies</span></h2>
+            <div data-fx-spot-group class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+                <div data-fx-reveal class="fx-spot p-6 sm:p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] hover:shadow-xl transition duration-300">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center border border-transparent bg-accent-100 dark:bg-accent-900/50 text-accent-600 dark:text-accent-400 dark:border-accent-500/20"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Data Analytics</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">SQL · CTEs &amp; Window Functions</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Query Optimization</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Python</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Hadoop · Impala · Hue</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">AWS Redshift</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">dbt</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Data Modeling</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Statistical Analysis</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Data Reconciliation (ERP · GL)</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Data Quality &amp; Lineage</span>
+                    </div>
+                </div>
+                <div data-fx-reveal class="fx-spot p-6 sm:p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-accent-500/50 dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] hover:shadow-xl transition duration-300">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center border border-transparent bg-indigo-100 dark:bg-accent-900/50 text-indigo-600 dark:text-accent-400 dark:border-accent-500/20"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Business Intelligence</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Power BI (Expert)</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Tableau</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Looker</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Dashboard Design</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Data Storytelling</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Executive Reporting</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">BI Design Systems</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">HTML/JS Dashboards</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Narrated Data Videos</span>
+                    </div>
+                </div>
+                <div data-fx-reveal class="fx-spot p-6 sm:p-8 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-emerald-400 dark:hover:border-emerald-500/50 dark:hover:shadow-[0_0_20px_rgba(16,185,129,0.15)] hover:shadow-xl transition duration-300">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center border border-transparent bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-400 dark:border-emerald-500/20"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Business Strategy</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Business Problem Framing</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">KPI Definition</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Stakeholder Management</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Ad hoc Analysis</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Pilot Evaluation</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Commercial Decision Support</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Cost Analytics (COGS · GP · PPV)</span>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">Promo &amp; Menu Analysis</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech Stack -->
+            <div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-8 text-center transition-colors duration-300">Tools & <span class="accent-word">Tech Stack</span></h3>
+                <div data-fx-spot-group class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+
+                    <!-- SQL -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-accent-100 dark:bg-accent-900/40 flex items-center justify-center text-accent-600 dark:text-accent-400 font-bold text-sm">SQL</div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">SQL</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Expert</span>
+                    </div>
+
+                    <!-- Python -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center p-2">
+                            <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Python</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Proficient</span>
+                    </div>
+
+                    <!-- Power BI -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-yellow-400 dark:hover:border-yellow-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-yellow-50 dark:bg-yellow-900/20 flex items-center justify-center p-1.5">
+                            <svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="32" rx="4" fill="#F2C811"/><rect x="6" y="10" width="5" height="14" rx="1" fill="#1E1E1E"/><rect x="13.5" y="7" width="5" height="17" rx="1" fill="#1E1E1E"/><rect x="21" y="4" width="5" height="20" rx="1" fill="#1E1E1E"/></svg>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Power BI</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Expert</span>
+                    </div>
+
+                    <!-- AWS Redshift -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-purple-400 dark:hover:border-purple-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center p-1.5">
+                            <svg viewBox="0 0 24 24" class="w-full h-full" fill="none">
+                                <path d="M12 2L3 6.5v11L12 22l9-4.5v-11L12 2z" fill="#8C4FFF"/>
+                                <path d="M12 2v20M3 6.5l9 5 9-5" stroke="white" stroke-width="0.8" stroke-opacity="0.4" fill="none"/>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Redshift</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Proficient</span>
+                    </div>
+
+                    <!-- dbt -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-orange-400 dark:hover:border-orange-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center p-1.5">
+                            <svg viewBox="0 0 256 256" class="w-full h-full" fill="none">
+                                <circle cx="128" cy="128" r="128" fill="#FF694B"/>
+                                <path d="M80 80h60c26.5 0 48 21.5 48 48s-21.5 48-48 48H80V80z" fill="white"/>
+                                <rect x="80" y="152" width="28" height="52" rx="4" fill="white"/>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">dbt</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Proficient</span>
+                    </div>
+
+                    <!-- Airflow -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center p-2">
+                            <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" alt="Apache Airflow" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Airflow</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Proficient</span>
+                    </div>
+
+                    <!-- Hadoop -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center p-2">
+                            <img src="https://cdn.simpleicons.org/apachehadoop/66CCFF" alt="Apache Hadoop" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Hadoop</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Proficient</span>
+                    </div>
+
+                    <!-- Impala -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-accent-100 dark:bg-accent-900/30 flex items-center justify-center font-bold text-accent-700 dark:text-accent-400 text-xs">IMP</div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Impala</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Proficient</span>
+                    </div>
+
+                    <!-- LLM -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-emerald-200 dark:border-emerald-800/50 hover:border-emerald-400 dark:hover:border-emerald-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center text-emerald-600 dark:text-emerald-400">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">LLM</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Proficient</span>
+                    </div>
+
+                    <!-- Azure DevOps -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-accent-50 dark:bg-accent-900/20 flex items-center justify-center p-1.5">
+                            <svg viewBox="0 0 24 24" class="w-full h-full" fill="#0078D4">
+                                <path d="M0 5.92L6.67 0l9.86 3.6V1.12L22 5.04v13.92l-5.47 4.16V20.4L5.6 17.76 4.8 8.56 0 5.92zm5.6 11.84l13.27 2.4V6.8L5.6 3.92v.8L10.93 9.6 5.6 10.08V17.76z"/>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Azure DevOps</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Familiar</span>
+                    </div>
+
+                    <!-- Tableau -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-orange-400 dark:hover:border-orange-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center p-1.5">
+                            <svg viewBox="0 0 24 24" class="w-full h-full" fill="#E97627">
+                                <path d="M11.03 2.59h1.94v3.26h3.26v1.94h-3.26v3.26h-1.94V7.79H7.77V5.85h3.26V2.59zm8.44 8.44h1.46v2.44h2.44v1.46h-2.44v2.44h-1.46v-2.44H17v-1.46h2.47v-2.44zM.63 11.03h1.46v2.44h2.44v1.46H2.09v2.44H.63v-2.44h-2.44v-1.46H.63v-2.44zm10.4 8.44h1.94v3.26h3.26v1.94h-3.26V28H11.03v-3.33H7.77v-1.94h3.26v-3.26z"/>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Tableau</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Familiar</span>
+                    </div>
+
+                    <!-- Looker -->
+                    <div data-fx-reveal class="fx-spot flex flex-col items-center gap-2 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-200">
+                        <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center p-2">
+                            <img src="https://cdn.simpleicons.org/looker/4285F4" alt="Looker" class="w-full h-full object-contain">
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 text-center">Looker</span>
+                        <span class="text-xs text-slate-400 dark:text-slate-500">Familiar</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="py-20 px-4 bg-slate-50 dark:bg-slate-900 transition-colors duration-300">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-12 text-center transition-colors duration-300">Professional <span class="accent-word">Experience</span></h2>
+            
+            <div class="relative" data-fx-timeline>
+                <!-- Timeline line -->
+                <div data-fx-timeline-line class="absolute left-5 top-6 bottom-6 w-0.5 -translate-x-1/2 rounded-full bg-slate-200 dark:bg-slate-800" aria-hidden="true"></div>
+
+                <div class="space-y-8">
+                    <!-- PT KALDU SARI NABATI INDONESIA -->
+                    <article data-fx-reveal class="relative pl-12 sm:pl-14">
+                        <span class="absolute left-5 top-[44px] sm:top-[56px] -translate-x-1/2 w-4 h-4 rounded-full ring-4 ring-slate-50 dark:ring-slate-900 fx-tl-dot" aria-hidden="true"></span>
+                        <div class="bg-white dark:bg-slate-800 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:border-accent-400 dark:hover:border-accent-500/50 hover:shadow-lg dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.1)] transition duration-300">
+                            <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-5">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-white rounded-xl shadow-sm flex items-center justify-center shrink-0 p-2 border border-slate-200 dark:border-slate-700">
+                                    <img loading="lazy" src="assets/images/logos/nabati.png" alt="PT Kaldu Sari Nabati Indonesia Logo" class="max-h-full max-w-full object-contain">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="text-accent-600 dark:text-accent-400 font-bold uppercase tracking-wide text-xs mb-1">PT Kaldu Sari Nabati Indonesia</div>
+                                    <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Data Analyst</h3>
+                                </div>
+                                <div class="sm:text-right shrink-0">
+                                    <div class="flex sm:justify-end items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-300">Nov 2025 – Present <span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-400">Current</span></div>
+                                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Bandung</div>
+                                </div>
+                            </div>
+                            <ul class="grid lg:grid-cols-2 gap-x-8 gap-y-3 list-disc ml-4 text-slate-600 dark:text-slate-300 text-sm leading-relaxed marker:text-accent-500 dark:marker:text-accent-500">
+                                <li>Embedded data partner for the commercial QSR team since Nov 2026: closed <strong class="text-slate-800 dark:text-white">57 logged work items and shipped 71 new metrics in three weeks</strong>, each recorded with a measured before and after.</li>
+                                <li>Built the <strong class="text-slate-800 dark:text-white">COGS per Menu engine</strong> for two countries (recipe valid on the day of sale × daily material price × items sold), reconciled to ERP actuals, cutting the per-material gap from 17.5% to 1.1%.</li>
+                                <li>Built the <strong class="text-slate-800 dark:text-white">RKI KPI Ops platform</strong>, a full QSR operations intelligence system integrating LLM to generate per-metric insights, auto-render HTML reports, trigger Power BI refreshes, and distribute PDF digests to all management levels every morning.</li>
+                                <li>Built <strong class="text-slate-800 dark:text-white">Sentinel P&amp;L</strong> together with the Finance team. The system monitors cost anomalies across the entire P&amp;L in real time and uses an LLM to generate a specific action recommendation for each anomaly detected, cutting detection speed by 3x.</li>
+                                <li>Designed the <strong class="text-slate-800 dark:text-white">Nabati Product DNA Design System</strong>, the first company-wide BI visual standard. It cut dashboard development cycles by 30% and visual revision requests by 50%, and has been adopted across all BI teams since.</li>
+                                <li>Led the <strong class="text-slate-800 dark:text-white">Full Self Order pilot analysis</strong>, quantified measurable sales uplift across outlets through a structured pre/post comparison, and presented findings directly to leadership as the basis for the national rollout decision.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- BANK SYARIAH INDONESIA -->
+                    <article data-fx-reveal class="relative pl-12 sm:pl-14">
+                        <span class="absolute left-5 top-[44px] sm:top-[56px] -translate-x-1/2 w-4 h-4 rounded-full ring-4 ring-slate-50 dark:ring-slate-900 fx-tl-dot" aria-hidden="true"></span>
+                        <div class="bg-white dark:bg-slate-800 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:border-accent-400 dark:hover:border-accent-500/50 hover:shadow-lg dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.1)] transition duration-300">
+                            <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-5">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-white rounded-xl shadow-sm flex items-center justify-center shrink-0 p-2 border border-slate-200 dark:border-slate-700">
+                                    <img loading="lazy" src="assets/images/logos/bsi.png" alt="Bank Syariah Indonesia Logo" class="max-h-full max-w-full object-contain">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="text-accent-600 dark:text-accent-400 font-bold uppercase tracking-wide text-xs mb-1">Bank Syariah Indonesia</div>
+                                    <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Business Intelligence Analyst</h3>
+                                </div>
+                                <div class="sm:text-right shrink-0">
+                                    <div class="flex sm:justify-end items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-300">Feb 2024 – Oct 2025</div>
+                                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Jakarta</div>
+                                </div>
+                            </div>
+                            <ul class="grid lg:grid-cols-2 gap-x-8 gap-y-3 list-disc ml-4 text-slate-600 dark:text-slate-300 text-sm leading-relaxed marker:text-accent-400 dark:marker:text-accent-500">
+                                <li>Shipped more than 8 critical dashboards used for performance monitoring across retail banking, gold products, MSMEs, and automotive financing.</li>
+                                <li>Worked extensively with the Big Data ecosystem: Hadoop, Impala, and Hue to extract and process large-scale transaction datasets.</li>
+                                <li>Built the centralized Branch Performance Hub used across 1,000 branches nationwide, closing a major visibility gap in operational monitoring.</li>
+                                <li>Built from scratch the first gold banking analytics dashboard in Indonesia, covering all bullion products, directly commissioned by top management.</li>
+                                <li>Produced AI initiative campaign content shown to 18,000 BSI employees across the organization.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- DINAS PENDIDIKAN PROVINSI JAWA BARAT -->
+                    <article data-fx-reveal class="relative pl-12 sm:pl-14">
+                        <span class="absolute left-5 top-[44px] sm:top-[56px] -translate-x-1/2 w-4 h-4 rounded-full ring-4 ring-slate-50 dark:ring-slate-900 fx-tl-dot" aria-hidden="true"></span>
+                        <div class="bg-white dark:bg-slate-800 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:border-accent-400 dark:hover:border-accent-500/50 hover:shadow-lg dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.1)] transition duration-300">
+                            <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-5">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 bg-white rounded-xl shadow-sm flex items-center justify-center shrink-0 p-2 border border-slate-200 dark:border-slate-700">
+                                    <img loading="lazy" src="assets/images/logos/disdik.png" alt="Dinas Pendidikan Provinsi Jawa Barat Logo" class="max-h-full max-w-full object-contain">
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="text-accent-600 dark:text-accent-400 font-bold uppercase tracking-wide text-xs mb-1">Dinas Pendidikan Provinsi Jawa Barat</div>
+                                    <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Full Stack Developer</h3>
+                                </div>
+                                <div class="sm:text-right shrink-0">
+                                    <div class="flex sm:justify-end items-center gap-2 text-sm font-medium text-slate-600 dark:text-slate-300">Jun 2022 – Feb 2024</div>
+                                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Bandung</div>
+                                </div>
+                            </div>
+                            <ul class="grid lg:grid-cols-2 gap-x-8 gap-y-3 list-disc ml-4 text-slate-600 dark:text-slate-300 text-sm leading-relaxed marker:text-accent-300 dark:marker:text-accent-500">
+                                <li>Built Sigesit Juara, a province-wide data platform used by 4,500 schools across West Java for teacher distribution analysis and planning.</li>
+                                <li>Designed a data scoring framework to evaluate and rank schools, giving the government a clear, defensible basis for prioritizing assistance.</li>
+                                <li>Built a Go-based automation tool for data extraction and structuring, eliminating manual input that had been causing errors upstream.</li>
+                                <li>Won 1st and 2nd Place from BP2D West Java for educational video campaigns on anti-bullying, student safety, and the Jabar Juara initiative.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="py-20 px-4 bg-slate-50 dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4 transition-colors duration-300">Licenses & <span class="accent-word">Certifications</span></h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg transition-colors duration-300">Verified credentials from globally recognized platforms and institutions.</p>
+            </div>
+
+            <div data-fx-spot-group class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Cert 1: Data Analytics With Python — ICE CENTER ITB -->
+                <a href="https://icecenter.itb.ac.id/wp-content/uploads/2025/05/dikdik_musfar_pribadi_data_analytics_certification.pdf" target="_blank" data-fx-reveal class="fx-spot group flex items-start gap-4 p-5 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-[#1d4ed8] flex items-center justify-center text-white font-black text-sm tracking-tight" aria-hidden="true">ITB</div>
+                    <div class="flex-1 min-w-0">
+                        <h4 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors leading-tight mb-1">Data Analytics With Python</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-2">ICE Center ITB Continuing Education &bull; <span class="font-medium">April 2025</span></p>
+                        <span class="inline-flex items-center gap-1 text-xs text-accent-600 dark:text-accent-400 font-semibold">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            Verify Credential
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Cert 2: PCAP Programming Essentials in Python — Cisco -->
+                <a href="https://drive.google.com/file/d/1A35YMbHlJf5MMc3ubKpPyznhpX_aU2SQ/view" target="_blank" data-fx-reveal class="fx-spot group flex items-start gap-4 p-5 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-[#049FD9] flex items-center justify-center text-white font-black text-[10px] tracking-wide" aria-hidden="true">CISCO</div>
+                    <div class="flex-1 min-w-0">
+                        <h4 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors leading-tight mb-1">PCAP: Programming Essentials in Python</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Cisco &bull; <span class="font-medium">June 2022</span></p>
+                        <span class="inline-flex items-center gap-1 text-xs text-accent-600 dark:text-accent-400 font-semibold">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            Verify Credential
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Cert 3: Python Data Science — Sanbercode -->
+                <a href="https://sanbercode.com/certificate/in/2466b05a-888c-4f4b-84a6-2ca0fe6eeee7" target="_blank" data-fx-reveal class="fx-spot group flex items-start gap-4 p-5 bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 hover:border-accent-400 dark:hover:border-accent-500/50 hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-orange-500 flex items-center justify-center text-white font-black text-sm" aria-hidden="true">SB</div>
+                    <div class="flex-1 min-w-0">
+                        <h4 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors leading-tight mb-1">Python — Data Science</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Sanbercode &bull; <span class="font-medium">May 2021</span></p>
+                        <span class="inline-flex items-center gap-1 text-xs text-accent-600 dark:text-accent-400 font-semibold">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            Verify Credential
+                        </span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 px-4 bg-white dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4 transition-colors duration-300">Professional <span class="accent-word">Recommendations</span></h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg transition-colors duration-300">What leaders and colleagues say about my work and impact.</p>
+            </div>
+
+            <div data-fx-spot-group class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <figure data-fx-reveal class="fx-spot flex flex-col h-full bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300">
+                    <span aria-hidden="true" class="block h-8 text-6xl leading-none font-serif text-accent-200 dark:text-accent-800">&ldquo;</span>
+                    <blockquote class="text-lg font-semibold text-slate-900 dark:text-white leading-snug">
+                        He did not simply deliver what was asked of him, he consistently raised the standard of work within the team.
+                    </blockquote>
+                    <details class="group mt-4 mb-6">
+                        <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden inline-flex items-center gap-1 text-xs font-semibold text-accent-600 dark:text-accent-400 hover:underline">
+                            <span class="group-open:hidden">Read full recommendation</span><span class="hidden group-open:inline">Show less</span>
+                            <svg class="w-3 h-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </summary>
+                        <div class="mt-3 space-y-3 text-sm italic leading-relaxed text-slate-600 dark:text-slate-300">
+                            <p>“I worked with Dikdik as his team lead, and he was genuinely one of the most unique team members I’ve had, in a very good way.</p>
+                            <p>Dikdik is a fast learner and one of the most resourceful people on the team. He did not simply deliver what was asked of him, he consistently raised the standard of work within the team. Beyond building reports and dashboards, he took the initiative to improve how we approached data storytelling and created dashboard guidelines that were later adopted by the entire team. What impressed me most was that he did all of this voluntarily, and those contributions are still being used today. His impact truly lasted.</p>
+                            <p>One collaboration that stands out to me was during the development of dashboards for our bullion banking products. At that time, the bank had just officially launched these products, so requests from senior management increased significantly. Dikdik already had many responsibilities, yet he managed the situation extremely well. He created his own project timeline, prioritized tasks effectively, and balanced this work alongside other projects and his personal time. All deliverables were completed with high quality and met expectations. He even managed to participate social projects back and forth between Jakarta and Bandung area during these times.</p>
+                            <p>Dikdik is dependable, proactive, and someone who creates real impact in a team. I would confidently recommend him and would gladly work with him again.”</p>
+                        </div>
+                    </details>
+                    <figcaption class="mt-auto pt-5 border-t border-slate-200 dark:border-slate-700 flex items-center gap-3">
+                        <img loading="lazy" src="assets/images/testimonials/fadli.jpeg" alt="Fadli Rizkiandi" class="w-12 h-12 shrink-0 rounded-full object-cover border-2 border-accent-100 dark:border-accent-900/50">
+                        <div class="min-w-0">
+                            <a href="https://www.linkedin.com/in/fadlirizkiandi/" target="_blank" rel="noopener" class="inline-flex items-center gap-1 font-bold text-slate-900 dark:text-white hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Fadli Rizkiandi <svg class="w-3 h-3 opacity-60" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-snug">AVP, Senior Data Lead</p>
+                            <p class="text-[11px] font-semibold uppercase tracking-wider text-accent-600 dark:text-accent-400 mt-1">Direct manager · BSI</p>
+                        </div>
+                    </figcaption>
+                </figure>
+
+                <!-- Testimonial 2 -->
+                <figure data-fx-reveal class="fx-spot flex flex-col h-full bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300">
+                    <span aria-hidden="true" class="block h-8 text-6xl leading-none font-serif text-accent-200 dark:text-accent-800">&ldquo;</span>
+                    <blockquote class="text-lg font-semibold text-slate-900 dark:text-white leading-snug">
+                        Dikdik brings creativity through his passion for UI/UX and storytelling, making every deliverable not just functional but highly engaging.
+                    </blockquote>
+                    <details class="group mt-4 mb-6">
+                        <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden inline-flex items-center gap-1 text-xs font-semibold text-accent-600 dark:text-accent-400 hover:underline">
+                            <span class="group-open:hidden">Read full recommendation</span><span class="hidden group-open:inline">Show less</span>
+                            <svg class="w-3 h-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </summary>
+                        <div class="mt-3 space-y-3 text-sm italic leading-relaxed text-slate-600 dark:text-slate-300">
+                            <p>“I had the pleasure of collaborating with Dikdik on several high impact projects at BSI, including the Regional Performance Dashboard covering all key banking domains (Funding, Financing, Digital Banking, EDC, QRIS, Payroll, and more).</p>
+                            <p>From day one, Dikdik impressed me with his can do attitude, problem solving mindset, and relentless drive to deliver even when it meant iterating through countless versions to achieve the best result.</p>
+                            <p>Beyond his strong technical and data visualization skills, Dikdik brings creativity through his passion for UI/UX and storytelling, making every deliverable not just functional but highly engaging.</p>
+                            <p>His collaborative nature, resilience, and commitment to excellence make him a true asset to any team.”</p>
+                        </div>
+                    </details>
+                    <figcaption class="mt-auto pt-5 border-t border-slate-200 dark:border-slate-700 flex items-center gap-3">
+                        <img loading="lazy" src="assets/images/testimonials/haniya.jpeg" alt="Haniya Azzahra" class="w-12 h-12 shrink-0 rounded-full object-cover border-2 border-accent-100 dark:border-accent-900/50">
+                        <div class="min-w-0">
+                            <a href="https://www.linkedin.com/in/haniya-azzahra/" target="_blank" rel="noopener" class="inline-flex items-center gap-1 font-bold text-slate-900 dark:text-white hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Haniya Azzahra <svg class="w-3 h-3 opacity-60" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-snug">Business Intelligence Analyst</p>
+                            <p class="text-[11px] font-semibold uppercase tracking-wider text-accent-600 dark:text-accent-400 mt-1">Senior colleague · BSI</p>
+                        </div>
+                    </figcaption>
+                </figure>
+
+                <!-- Testimonial 3 -->
+                <figure data-fx-reveal class="fx-spot flex flex-col h-full bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300">
+                    <span aria-hidden="true" class="block h-8 text-6xl leading-none font-serif text-accent-200 dark:text-accent-800">&ldquo;</span>
+                    <blockquote class="text-lg font-semibold text-slate-900 dark:text-white leading-snug">
+                        He consistently delivered high quality results on time and often surprised the team with creative, out of the box solutions.
+                    </blockquote>
+                    <details class="group mt-4 mb-6">
+                        <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden inline-flex items-center gap-1 text-xs font-semibold text-accent-600 dark:text-accent-400 hover:underline">
+                            <span class="group-open:hidden">Read full recommendation</span><span class="hidden group-open:inline">Show less</span>
+                            <svg class="w-3 h-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                        </summary>
+                        <div class="mt-3 space-y-3 text-sm italic leading-relaxed text-slate-600 dark:text-slate-300">
+                            <p>“I had the pleasure of working as Dikdik Musfar’s direct supervisor for two years at the West Java Provincial Education Office, where we collaborated on the development of an integrated information system for teachers and education personnel.</p>
+                            <p>Dikdik is a highly dedicated and quick learning professional with an exceptional work ethic. He consistently delivered high quality results on time and often surprised the team with creative, out of the box solutions.</p>
+                            <p>One of his most valuable contributions was during the development of several key features in the system, where he demonstrated strong leadership, excellent collaboration, and sharp analytical thinking. His ability to break down complex problems and offer practical, well thought out solutions made a significant impact on the project’s success.</p>
+                            <p>I wholeheartedly recommend Dikdik Musfar for any role that requires perseverance, initiative, and a strong commitment to delivering results. He would be a tremendous asset to any organization.”</p>
+                        </div>
+                    </details>
+                    <figcaption class="mt-auto pt-5 border-t border-slate-200 dark:border-slate-700 flex items-center gap-3">
+                        <img loading="lazy" src="assets/images/testimonials/shendy.jpeg" alt="Shendy Aditya" class="w-12 h-12 shrink-0 rounded-full object-cover border-2 border-accent-100 dark:border-accent-900/50">
+                        <div class="min-w-0">
+                            <a href="https://www.linkedin.com/in/shendy-aditya-anggara/" target="_blank" rel="noopener" class="inline-flex items-center gap-1 font-bold text-slate-900 dark:text-white hover:text-accent-600 dark:hover:text-accent-400 transition-colors">Shendy Aditya <svg class="w-3 h-3 opacity-60" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 leading-snug">System &amp; Business Analyst</p>
+                            <p class="text-[11px] font-semibold uppercase tracking-wider text-accent-600 dark:text-accent-400 mt-1">Direct supervisor · Disdik Jabar</p>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Organizations -->
+    <section id="education" class="py-20 px-4 bg-slate-50 dark:bg-slate-900 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-stretch">
+            
+            <!-- Education -->
+            <div class="flex flex-col">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-8 transition-colors duration-300">Education</h2>
+                <div data-fx-reveal class="bg-white dark:bg-slate-800 p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-300 flex-1">
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white transition-colors duration-300">Politeknik Piksi Ganesha</h3>
+                    <div class="text-accent-600 dark:text-accent-400 font-semibold mb-4 transition-colors duration-300">Class of 2018 to 2022</div>
+                    <ul class="space-y-3 text-slate-600 dark:text-slate-400 text-sm transition-colors duration-300">
+                        <li class="flex items-start">
+                            <span class="text-accent-500 dark:text-accent-500 mr-2 transition-colors duration-300">&bull;</span>
+                            Graduated Top of Class Best Graduate in Informatics Cohort
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-500 dark:text-accent-500 mr-2 transition-colors duration-300">&bull;</span>
+                            Bachelor of Applied Science in Information Management GPA 3.80
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-500 dark:text-accent-500 mr-2 transition-colors duration-300">&bull;</span>
+                            Associate Degree in Computer Engineering GPA 3.58
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Volunteering / Organization -->
+            <div class="flex flex-col">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-8 transition-colors duration-300">Organizations</h2>
+                <div data-fx-reveal class="bg-white dark:bg-slate-800 p-8 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm hover:border-accent-400 dark:hover:border-accent-500/50 transition duration-300 flex-1">
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white transition-colors duration-300">Karang Taruna Haur Galur</h3>
+                    <div class="text-accent-600 dark:text-accent-400 font-semibold mb-4 transition-colors duration-300">Head of Communication and Information | July 2020 to March 2025</div>
+                    <ul class="space-y-3 text-slate-600 dark:text-slate-400 text-sm transition-colors duration-300">
+                        <li class="flex items-start">
+                            <span class="text-accent-500 dark:text-accent-500 mr-2 transition-colors duration-300">&bull;</span>
+                            Developed an analytical system to evaluate social welfare data ensuring accurate assistance for over 18000 residents.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-500 dark:text-accent-500 mr-2 transition-colors duration-300">&bull;</span>
+                            Engineered an automated data collection workflow improving submission efficiency by 80% and enhancing overall data quality.
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-accent-500 dark:text-accent-500 mr-2 transition-colors duration-300">&bull;</span>
+                            Implemented continuous data monitoring for social aid distribution enabling community leaders to make informed decisions.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NEW SECTION: Social Impact & Teaching -->
+    <section id="social-impact" class="py-20 px-4 bg-white dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4 transition-colors duration-300">Social Impact & <span class="accent-word">Volunteering</span></h2>
+                <p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg transition-colors duration-300">Empowering communities and inspiring the next generation through education.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Bromo Experience Card -->
+                <div data-fx-reveal class="bg-slate-50 dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300 flex flex-col group">
+                    <div class="h-56 bg-slate-200 dark:bg-slate-700 relative overflow-hidden">
+                        <img loading="lazy" src="assets/images/gallery/sby.jpg" alt="Teaching at SD Ngadisari Bromo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="px-3 py-1 bg-accent-600/90 text-white text-xs font-bold uppercase tracking-wider rounded backdrop-blur-sm shadow-lg">1000 Guru Surabaya (TNT #33)</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Volunteer Teacher at SD Ngadisari</h3>
+                        <div class="text-sm text-slate-500 dark:text-slate-400 mb-4 font-medium flex items-center gap-1">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Mount Bromo, East Java
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4 flex-grow transition-colors duration-300">
+                            Taught 1st-grade students at the highest-altitude school in the Bromo region. Fostered a highly tolerant and polite learning environment while inspiring students with high aspirations to become doctors, police officers, and more. Organized interactive learning sessions focused on traditional games, driving enthusiastic and joyful student participation.
+                        </p>
+                        <!-- YouTube Button -->
+                        <a href="https://www.youtube.com/watch?v=h2GtVXGUG9c" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 mb-6 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 font-semibold text-sm rounded-lg hover:bg-red-200 dark:hover:bg-red-900/50 transition-colors w-fit">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                            Watch Documentary
+                        </a>
+                        <div class="mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">
+                                "At the highest peak of Bromo, I learned that no altitude is too high for a child's dreams."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Garut Experience Card -->
+                <div data-fx-reveal class="bg-slate-50 dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-xl dark:hover:shadow-[0_0_20px_rgba(163,148,255,0.15)] transition duration-300 flex flex-col group">
+                    <div class="h-56 bg-slate-200 dark:bg-slate-700 relative overflow-hidden">
+                        <img loading="lazy" src="assets/images/gallery/bdg.jpg" alt="Teaching at SD 1 Panawa Garut" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <span class="px-3 py-1 bg-accent-600/90 text-white text-xs font-bold uppercase tracking-wider rounded backdrop-blur-sm shadow-lg">1000 Guru Bandung (TNT #31)</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Volunteer Teacher at SD 1 Panawa</h3>
+                        <div class="text-sm text-slate-500 dark:text-slate-400 mb-4 font-medium flex items-center gap-1">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Garut, West Java
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4 flex-grow transition-colors duration-300">
+                            Taught 3rd-grade students in a community deeply rooted in Sundanese culture. Delivered engaging lessons on recognizing local flora and fauna, as well as crucial first aid for insect stings. Built deep emotional connections with the incredibly friendly and cheerful children, culminating in a deeply moving farewell.
+                        </p>
+                        <!-- YouTube Button -->
+                        <a href="https://www.youtube.com/watch?v=Th4iBBa5gbw" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 mb-6 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 font-semibold text-sm rounded-lg hover:bg-red-200 dark:hover:bg-red-900/50 transition-colors w-fit">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                            Watch Documentary
+                        </a>
+                        <div class="mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">
+                                "We came to teach them about nature, but their cheerful smiles and tearful goodbyes taught us the true meaning of sincere connection."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-4 bg-gradient-to-br from-accent-600 to-indigo-700 dark:from-slate-800 dark:to-slate-900 transition-colors duration-300">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 data-fx-split class="text-3xl md:text-4xl font-extrabold text-white mb-4">Need numbers people can trust?</h2>
+            <p class="text-accent-100 dark:text-slate-400 text-lg mb-10 max-w-xl mx-auto">
+                A role on your data team, a broken pipeline, a dashboard nobody opens, or a business question no one can answer yet: I'd like to hear about it.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a data-fx-magnetic href="mailto:dikdikmusfar@gmail.com" class="px-8 py-4 bg-white text-accent-700 font-bold rounded-xl hover:bg-accent-50 transition shadow-lg text-base">
+                    Send me an email
+                </a>
+                <a data-fx-magnetic href="https://www.linkedin.com/in/dikdikmusfar/" target="_blank" class="px-8 py-4 bg-white/10 text-white font-semibold rounded-xl border border-white/30 hover:bg-white/20 transition text-base">
+                    Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-100 dark:bg-slate-950 py-10 text-center border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col items-center gap-4">
+            <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-500 dark:text-slate-500">
+                <a href="mailto:dikdikmusfar@gmail.com" class="hover:text-accent-600 dark:hover:text-accent-400 transition">dikdikmusfar@gmail.com</a>
+                <span class="hidden sm:inline">·</span>
+                <a href="https://www.linkedin.com/in/dikdikmusfar/" target="_blank" class="hover:text-accent-600 dark:hover:text-accent-400 transition">linkedin.com/in/dikdikmusfar</a>
+                <span class="hidden sm:inline">·</span>
+                <span>Bandung, Indonesia</span>
+            </div>
+            <p class="text-slate-400 dark:text-slate-600 text-xs">© 2026 Dikdik Musfar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" aria-label="Scroll to top" class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-accent-600 dark:bg-accent-500 text-white dark:text-slate-900 shadow-lg shadow-accent-200 dark:shadow-[0_0_15px_rgba(163,148,255,0.4)] flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-accent-700 dark:hover:bg-accent-400 hover:scale-110">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"></path></svg>
+    </button>
+
+    <!-- Scripts -->
+    <script>
+        // Dropdown Nav (Projects & More)
+        function setupDropdown(wrapperId, btnId, menuId, chevronId) {
+            const wrapper = document.getElementById(wrapperId);
+            const btn = document.getElementById(btnId);
+            const menu = document.getElementById(menuId);
+            const chevron = document.getElementById(chevronId);
+
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isOpen = !menu.classList.contains('hidden');
+                // Close all dropdowns first
+                document.querySelectorAll('.nav-dropdown-menu').forEach(m => m.classList.add('hidden'));
+                document.querySelectorAll('.nav-chevron').forEach(c => c.classList.remove('rotate-180'));
+                if (!isOpen) {
+                    menu.classList.remove('hidden');
+                    chevron.classList.add('rotate-180');
+                }
+            });
+
+            // Close when clicking a link inside
+            menu.querySelectorAll('.nav-dropdown-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                    chevron.classList.remove('rotate-180');
+                });
+            });
+        }
+
+        setupDropdown('nav-projects-wrapper', 'nav-projects-btn', 'nav-projects-menu', 'nav-projects-chevron');
+        setupDropdown('nav-more-wrapper', 'nav-more-btn', 'nav-more-menu', 'nav-more-chevron');
+
+        // Add classes for global close
+        document.getElementById('nav-projects-menu').classList.add('nav-dropdown-menu');
+        document.getElementById('nav-more-menu').classList.add('nav-dropdown-menu');
+        document.getElementById('nav-projects-chevron').classList.add('nav-chevron');
+        document.getElementById('nav-more-chevron').classList.add('nav-chevron');
+
+        // Close dropdowns on outside click
+        document.addEventListener('click', () => {
+            document.querySelectorAll('.nav-dropdown-menu').forEach(m => m.classList.add('hidden'));
+            document.querySelectorAll('.nav-chevron').forEach(c => c.classList.remove('rotate-180'));
+        });
+
+        // Theme (Dark/Light): icon and label switch via CSS; the choice is remembered across pages.
+        // Where the browser supports it, the new theme spreads out in a circle from the toggle.
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        themeToggleBtn.addEventListener('click', () => {
+            const apply = () => {
+                const isDark = htmlElement.classList.toggle('dark');
+                try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (e) {}
+            };
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!document.startViewTransition || reduce) { apply(); return; }
+            const r = themeToggleBtn.getBoundingClientRect();
+            const x = r.left + r.width / 2;
+            const y = r.top + r.height / 2;
+            const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+            htmlElement.classList.add('theme-vt');
+            const vt = document.startViewTransition(apply);
+            vt.ready.then(() => htmlElement.animate(
+                { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+                { duration: 700, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', pseudoElement: '::view-transition-new(root)' }
+            )).catch(() => {});
+            vt.finished.finally(() => htmlElement.classList.remove('theme-vt'));
+        });
+
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const hamburgerIcon = document.getElementById('hamburger-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', isOpen);
+            hamburgerIcon.classList.toggle('hidden', !isOpen);
+            closeIcon.classList.toggle('hidden', isOpen);
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                hamburgerIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            });
+        });
+
+        // Scroll to Top
+        const scrollToTopBtn = document.getElementById('scroll-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 400) {
+                scrollToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                scrollToTopBtn.classList.add('opacity-100');
+            } else {
+                scrollToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+                scrollToTopBtn.classList.remove('opacity-100');
+            }
+        });
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Intersection Observer untuk Animasi Scroll pada Kartu Proyek
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15 
+            };
+
+            const projectObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const projectCards = document.querySelectorAll('.project-card');
+            projectCards.forEach(card => {
+                projectObserver.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

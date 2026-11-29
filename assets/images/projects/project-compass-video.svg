@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Illustration: a narrated explainer video of a dashboard with an owl guide and subtitles, and a privacy gate that keeps figures out of the voice script (no real data)</title>
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#08080b" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f2ff"/>
+      <stop offset="1" stop-color="#ecfeff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Video frame -->
+  <rect x="40" y="40" width="760" height="595" rx="22" fill="#111117" filter="url(#sh)"/>
+  <rect x="70" y="70" width="700" height="430" rx="12" fill="#fafafa"/>
+  <!-- dashboard on screen -->
+  <rect x="95" y="95" width="200" height="14" rx="7" fill="#26262e"/>
+  <rect x="95" y="130" width="150" height="80" rx="10" fill="#fff" stroke="#e5e5eb"/><rect x="110" y="150" width="70" height="16" rx="5" fill="#26262e"/><rect x="110" y="178" width="40" height="12" rx="6" fill="#d1fae5"/>
+  <rect x="260" y="130" width="150" height="80" rx="10" fill="#fff" stroke="#e5e5eb"/><rect x="275" y="150" width="80" height="16" rx="5" fill="#26262e"/><rect x="275" y="178" width="40" height="12" rx="6" fill="#ffe4e6"/>
+  <rect x="95" y="230" width="460" height="245" rx="10" fill="#fff" stroke="#e5e5eb"/>
+  <path d="M115 430 C 170 420, 210 380, 260 390 S 350 330, 400 340 S 480 280, 535 270" fill="none" stroke="#5a48e8" stroke-width="4" stroke-linecap="round"/>
+  <!-- highlight box the narration points at -->
+  <rect x="380" y="250" width="170" height="120" rx="12" fill="none" stroke="#f59e0b" stroke-width="4" stroke-dasharray="10 6"/>
+  <!-- owl guide -->
+  <g transform="translate(655 360)">
+    <ellipse cx="0" cy="40" rx="78" ry="92" fill="#8573f7"/>
+    <ellipse cx="0" cy="62" rx="48" ry="58" fill="#d9d2ff"/>
+    <path d="M-62 -36 l14 -34 20 26 Z M62 -36 l-14 -34 -20 26 Z" fill="#8573f7"/>
+    <circle cx="-30" cy="0" r="27" fill="#fff"/><circle cx="30" cy="0" r="27" fill="#fff"/>
+    <circle cx="-26" cy="4" r="12" fill="#111117"/><circle cx="34" cy="4" r="12" fill="#111117"/>
+    <circle cx="-22" cy="0" r="4" fill="#fff"/><circle cx="38" cy="0" r="4" fill="#fff"/>
+    <path d="M-9 26 l9 14 9 -14 Z" fill="#f59e0b"/>
+  </g>
+  <!-- subtitle -->
+  <rect x="160" y="440" width="420" height="40" rx="10" fill="#111117" opacity=".82"/>
+  <rect x="185" y="455" width="250" height="10" rx="5" fill="#fff"/><rect x="445" y="455" width="110" height="10" rx="5" fill="#a394ff"/>
+  <!-- player controls -->
+  <circle cx="105" cy="560" r="26" fill="#5a48e8"/>
+  <path d="M97 547 l22 13 -22 13 Z" fill="#fff"/>
+  <rect x="150" y="555" width="600" height="10" rx="5" fill="#26262e"/>
+  <rect x="150" y="555" width="260" height="10" rx="5" fill="#a394ff"/>
+  <circle cx="410" cy="560" r="10" fill="#fff"/>
+  <g fill="#50505c"><rect x="150" y="590" width="6" height="18" rx="3"/><rect x="162" y="584" width="6" height="30" rx="3"/><rect x="174" y="592" width="6" height="14" rx="3"/><rect x="186" y="580" width="6" height="38" rx="3"/><rect x="198" y="588" width="6" height="22" rx="3"/><rect x="210" y="594" width="6" height="10" rx="3"/><rect x="222" y="584" width="6" height="30" rx="3"/><rect x="234" y="590" width="6" height="18" rx="3"/></g>
+
+  <!-- Privacy gate: script lines checked before they reach the online voice -->
+  <rect x="830" y="40" width="330" height="595" rx="18" fill="#fff" stroke="#e5e5eb" filter="url(#sh)"/>
+  <rect x="856" y="68" width="140" height="14" rx="7" fill="#26262e"/>
+  <path d="M995 120 l75 28 v62 c0 52 -34 88 -75 104 c-41 -16 -75 -52 -75 -104 v-62 Z" fill="#ebe7ff" stroke="#5a48e8" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M967 214 l20 20 36 -40" fill="none" stroke="#5a48e8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="860" y="360" width="270" height="44" rx="12" fill="#f2f2f5"/><rect x="878" y="377" width="150" height="10" rx="5" fill="#a3a3b2"/><circle cx="1104" cy="382" r="11" fill="#10b981"/>
+    <rect x="860" y="418" width="270" height="44" rx="12" fill="#ffe4e6"/><rect x="878" y="435" width="70" height="10" rx="5" fill="#a3a3b2"/><rect x="956" y="431" width="56" height="18" rx="6" fill="#fb7185"/><line x1="952" y1="440" x2="1016" y2="440" stroke="#be123c" stroke-width="3"/><circle cx="1104" cy="440" r="11" fill="#fb7185"/><path d="M1099 435l10 10M1109 435l-10 10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="860" y="476" width="270" height="44" rx="12" fill="#f2f2f5"/><rect x="878" y="493" width="180" height="10" rx="5" fill="#a3a3b2"/><circle cx="1104" cy="498" r="11" fill="#10b981"/>
+    <rect x="860" y="534" width="270" height="44" rx="12" fill="#f2f2f5"/><rect x="878" y="551" width="120" height="10" rx="5" fill="#a3a3b2"/><circle cx="1104" cy="556" r="11" fill="#10b981"/>
+  </g>
+</svg>

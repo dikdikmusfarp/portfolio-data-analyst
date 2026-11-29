@@ -1,0 +1,304 @@
+/*
+ * Motion effects for the portfolio (behaviour lives in assets/js/motion.js).
+ * Palette from the November redesign: violet accent with a cyan second accent.
+ *
+ * 01 .fx-hero            particle network over a dot field, aurora and cursor glow behind the hero
+ * 02 .fx-decoding        decode/scramble text (applied while animating)
+ * 03 [data-fx-count]     count-up numbers (JS only)
+ * 04 .fx-pipe-*          data packet flowing through the RKI pipeline
+ * 05 .fx-spot            card border that lights up under the cursor
+ * 06 .fx-hidden/.fx-reveal  staggered reveal on scroll
+ * 07 .accent-word        serif italic accent word with a slow gradient shimmer
+ * 08 .fx-portrait        cutout photo; chart cards fan out from behind it on hover (tap on touch)
+ * 09 [data-fx-split]     headline revealed word by word
+ * 10 .fx-progress        scroll progress bar
+ * 11 .fx-nav-indicator   sliding highlight behind the nav item (hover + scrollspy)
+ * 12 [data-fx-tilt]      3D tilt on featured project cards
+ * 13 [data-fx-magnetic]  buttons pulled toward the cursor (JS only)
+ * 14 .fx-marquee         scrolling tools ticker
+ * 15 [data-fx-timeline]  experience line that fills as you scroll
+ * 16 .fx-filter          category filter on the projects page
+ * 17 .theme-vt           circular reveal when switching theme
+ */
+
+:root {
+  --fx-rgb: 90 72 232;
+  --fx-rgb-2: 8 145 178;
+  --fx-text-rgb: 8 8 11;
+  --fx-pipe-rgb: 5 150 105;
+  --fx-dot-idle: #d0d0d9;
+  --fx-line: rgb(12 12 24 / .1);
+  --fx-chart-bg: rgb(255 255 255 / .86);
+  --fx-text: #08080b;
+  --fx-bg: #fafafa;
+  --fx-muted: #50505c;
+  --fx-aurora-1: .2;
+  --fx-aurora-2: .16;
+  --fx-ease: cubic-bezier(.22, 1, .36, 1);
+}
+.dark {
+  --fx-rgb: 163 148 255;
+  --fx-rgb-2: 95 212 244;
+  --fx-text-rgb: 244 244 247;
+  --fx-pipe-rgb: 52 211 153;
+  --fx-dot-idle: #26262e;
+  --fx-line: rgb(255 255 255 / .1);
+  --fx-chart-bg: rgb(17 17 23 / .84);
+  --fx-text: #f4f4f7;
+  --fx-bg: #08080b;
+  --fx-muted: #a3a3b2;
+  --fx-aurora-1: .24;
+  --fx-aurora-2: .14;
+}
+
+/* 01 · Hero particle field ------------------------------------------------ */
+.fx-hero { position: relative; overflow: hidden; isolation: isolate; }
+.fx-hero-canvas,
+.fx-hero-glow { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.fx-hero-canvas {
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent);
+  mask-image: linear-gradient(to bottom, #000 65%, transparent);
+}
+.fx-hero-glow {
+  background: radial-gradient(420px circle at var(--mx, 75%) var(--my, 35%), rgb(var(--fx-rgb) / .12), transparent 65%);
+}
+.fx-aurora { position: absolute; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+.fx-aurora span { position: absolute; border-radius: 50%; filter: blur(90px); will-change: transform; }
+.fx-aurora span:nth-child(1) {
+  width: 46vw; height: 46vw; min-width: 320px; min-height: 320px; left: -10vw; top: -18vw;
+  background: rgb(var(--fx-rgb)); opacity: var(--fx-aurora-1);
+  animation: fx-drift-a 19s ease-in-out infinite alternate;
+}
+.fx-aurora span:nth-child(2) {
+  width: 38vw; height: 38vw; min-width: 260px; min-height: 260px; right: -8vw; top: 8vh;
+  background: rgb(var(--fx-rgb-2)); opacity: var(--fx-aurora-2);
+  animation: fx-drift-b 23s ease-in-out infinite alternate;
+}
+
+/* 02 · Decode text -------------------------------------------------------- */
+.fx-decoding { white-space: nowrap; overflow: hidden; vertical-align: bottom; }
+
+/* 04 · Pipeline data flow -------------------------------------------------- */
+.fx-pipe-track { position: absolute; width: 2px; transform: translateX(-50%); pointer-events: none; }
+.fx-pipe-lane { position: absolute; inset: 0; animation: fx-travel-y 5s linear infinite; }
+.fx-pipe-packet {
+  position: absolute; left: 50%; top: 0;
+  width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%;
+  background: rgb(var(--fx-pipe-rgb));
+  box-shadow: 0 0 14px 4px rgb(var(--fx-pipe-rgb) / .55);
+}
+.fx-pipe-packet::before {
+  content: ""; position: absolute; left: 4px; bottom: 6px; width: 2px; height: 48px;
+  background: linear-gradient(to bottom, transparent, rgb(var(--fx-pipe-rgb) / .85));
+}
+.fx-pipe-dot { animation: fx-ping 5s linear infinite; animation-delay: var(--fx-ping-delay, 0s); }
+
+/* 05 · Spotlight border ---------------------------------------------------- */
+.fx-spot { --x: -999px; --y: -999px; position: relative; isolation: isolate; }
+.fx-spot::before {
+  content: ""; position: absolute; inset: 0; z-index: 5; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: radial-gradient(260px circle at var(--x) var(--y), rgb(var(--fx-rgb) / .9), transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+.fx-spot::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(360px circle at var(--x) var(--y), rgb(var(--fx-rgb) / .08), transparent 60%);
+}
+
+/* 06 · Staggered reveal ----------------------------------------------------- */
+.fx-hidden { opacity: 0; transform: translateY(18px); filter: blur(8px); }
+.fx-reveal { animation: fx-rise .75s var(--fx-ease) both; animation-delay: var(--fx-reveal-delay, 0ms); }
+
+/* 07 · Accent word ------------------------------------------------------------ */
+.accent-word {
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -.01em;
+  padding-right: .06em;
+  background: linear-gradient(100deg, rgb(var(--fx-rgb)) 0%, rgb(var(--fx-rgb-2)) 45%, rgb(var(--fx-rgb)) 90%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: fx-shimmer 7s ease-in-out infinite alternate;
+}
+
+/* 08 · Portrait ---------------------------------------------------------------
+ * The cutout photo (transparent PNG, 4:5) has no background. Six small chart cards
+ * sit hidden behind the body; on hover (tap on touch, via .is-open) they fan out
+ * to their spot. --open is 0 or 1, and every moving property is derived from it.
+ * Card positions are in cqw: --x/--y offset from the body centre, --w the width. */
+.fx-portrait { --open: 0; margin: 0; cursor: default; }
+.fx-portrait.is-open { --open: 1; }
+@media (hover: hover) and (pointer: fine) { .fx-portrait:hover { --open: 1; } }
+.fx-portrait-stage { position: relative; aspect-ratio: 4 / 5; container-type: inline-size; }
+.fx-portrait-img {
+  position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%;
+  object-fit: contain; object-position: bottom;
+  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 99%);
+  mask-image: linear-gradient(to bottom, #000 78%, transparent 99%);
+}
+.fx-charts { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.fx-chart {
+  position: absolute; left: 45%; top: 55%;
+  width: calc(var(--w) * 1cqw);
+  padding: 2.4cqw 2.8cqw 2.8cqw;
+  border: 1px solid var(--fx-line); border-radius: 2.6cqw;
+  background: var(--fx-chart-bg);
+  box-shadow: 0 12px 30px -14px rgb(0 0 0 / .35);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  translate: calc(-50% + var(--x) * var(--open) * 1cqw) calc(-50% + var(--y) * var(--open) * 1cqw);
+  scale: calc(.3 + .7 * var(--open));
+  rotate: calc(var(--r) * var(--open));
+  opacity: var(--open);
+  transition: translate .7s var(--fx-ease), scale .7s var(--fx-ease), rotate .7s var(--fx-ease), opacity .35s;
+  transition-delay: calc(var(--i) * 55ms * var(--open));
+}
+.fx-chart small {
+  display: block; margin-bottom: 1.6cqw;
+  font: 500 max(7px, 2.4cqw)/1 "JetBrains Mono", ui-monospace, monospace;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--fx-muted);
+}
+.fx-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.fx-chart .fx-c1 { color: rgb(var(--fx-rgb)); }
+.fx-chart .fx-c2 { color: rgb(var(--fx-rgb-2)); }
+.fx-chart .fx-c3 { color: #fb7185; }
+.fx-chart .fx-c4 { color: #10b981; }
+.fx-chart .fx-cg { color: var(--fx-line); }
+.fx-chart .fx-ct { color: var(--fx-text); }
+.fx-portrait-cap {
+  display: flex; justify-content: space-between; gap: 1rem; margin-top: 14px; white-space: nowrap;
+  font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .66rem;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--fx-muted);
+}
+
+/* 09 · Word-by-word headline ---------------------------------------------------- */
+.js [data-fx-split]:not(.is-split) { visibility: hidden; animation: fx-unhide 0s 2.5s forwards; }
+[data-fx-split] .fx-w {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(.4em);
+  filter: blur(10px);
+  transition: opacity 1s var(--fx-ease), transform 1s var(--fx-ease), filter 1s var(--fx-ease);
+  transition-delay: calc(var(--i) * 55ms);
+}
+[data-fx-split].is-in .fx-w { opacity: 1; transform: none; filter: none; }
+
+/* 10 · Scroll progress ------------------------------------------------------------ */
+.fx-progress {
+  position: fixed; inset: 0 0 auto 0; z-index: 60; height: 2px; pointer-events: none;
+  background: linear-gradient(90deg, rgb(var(--fx-rgb)), rgb(var(--fx-rgb-2)));
+  transform: scaleX(var(--scroll, 0));
+  transform-origin: 0 50%;
+}
+
+/* 11 · Nav indicator ---------------------------------------------------------------- */
+[data-fx-nav-item] { position: relative; z-index: 1; }
+[data-fx-nav-item].is-active { color: rgb(var(--fx-rgb)); }
+.fx-nav-indicator {
+  position: absolute; left: 0; top: 0; z-index: 0; pointer-events: none;
+  width: var(--w, 0px); height: var(--h, 0px);
+  transform: translate(var(--x, 0px), var(--y, 0px));
+  border-radius: 8px;
+  background: rgb(var(--fx-rgb) / .1);
+  border: 1px solid rgb(var(--fx-rgb) / .18);
+  opacity: 0;
+  transition: transform .5s var(--fx-ease), width .5s var(--fx-ease), height .5s var(--fx-ease), opacity .3s;
+}
+.fx-nav-indicator.is-on { opacity: 1; }
+
+/* 12 · Tilt ---------------------------------------------------------------------------- */
+.fx-spot[data-fx-tilt] {
+  transform: perspective(1600px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform .6s var(--fx-ease), border-color .3s, box-shadow .3s;
+}
+
+/* 14 · Tools ticker ---------------------------------------------------------------------- */
+.fx-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.fx-marquee-track { display: flex; width: max-content; animation: fx-marquee var(--dur, 46s) linear infinite; }
+.fx-marquee--reverse .fx-marquee-track { animation-direction: reverse; }
+.fx-marquee:hover .fx-marquee-track { animation-play-state: paused; }
+.fx-marquee-item {
+  display: inline-flex; align-items: baseline; gap: .6rem; padding: .5rem 0;
+  color: var(--fx-text); font-size: clamp(1.5rem, 3.2vw, 2.4rem); font-weight: 600; letter-spacing: -.035em; white-space: nowrap;
+}
+.fx-marquee-item small {
+  font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .68rem; font-weight: 400;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--fx-muted);
+}
+.fx-marquee-item::after {
+  content: ""; align-self: center; width: 6px; height: 6px; margin: 0 clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: 50%; background: rgb(var(--fx-rgb)); opacity: .7;
+}
+.fx-marquee--reverse .fx-marquee-item { color: transparent; -webkit-text-stroke: 1px rgb(var(--fx-text-rgb) / .28); }
+.fx-marquee--reverse .fx-marquee-item small { -webkit-text-stroke: 0; }
+
+/* 15 · Experience timeline --------------------------------------------------------------- */
+.fx-timeline-fill {
+  position: absolute; inset: 0; border-radius: inherit;
+  background: linear-gradient(rgb(var(--fx-rgb)), rgb(var(--fx-rgb-2)));
+  box-shadow: 0 0 12px rgb(var(--fx-rgb) / .7);
+  transform: scaleY(var(--p, 0));
+  transform-origin: 50% 0;
+}
+.fx-tl-dot { background: rgb(var(--fx-rgb)); transition: background-color .5s, box-shadow .5s; }
+.fx-tl-armed .fx-tl-dot { background: var(--fx-dot-idle); }
+.fx-tl-armed .fx-tl-dot.is-active {
+  background: rgb(var(--fx-rgb));
+  box-shadow: 0 0 0 5px rgb(var(--fx-rgb) / .15), 0 0 18px rgb(var(--fx-rgb) / .8);
+}
+
+/* 16 · Projects filter -------------------------------------------------------------------- */
+.fx-filter {
+  display: inline-flex; align-items: baseline; gap: .5rem; padding: 8px 16px;
+  border: 1px solid var(--fx-line); border-radius: 999px;
+  font-size: .875rem; font-weight: 600; color: var(--fx-muted);
+  transition: color .3s, border-color .3s, background-color .4s;
+}
+.fx-filter small { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .66rem; font-weight: 400; opacity: .7; }
+.fx-filter:hover { color: var(--fx-text); border-color: rgb(var(--fx-rgb) / .5); }
+.fx-filter.is-active { background: var(--fx-text); border-color: var(--fx-text); color: var(--fx-bg); }
+.fx-filter:focus-visible { outline: 2px solid rgb(var(--fx-rgb)); outline-offset: 2px; }
+.fx-filtered-out { display: none !important; }
+@keyframes fx-pop { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+
+/* 17 · Theme switch: circular reveal ------------------------------------------------------ */
+.theme-vt::view-transition-old(root),
+.theme-vt::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-group(*) { animation-duration: .55s; animation-timing-function: cubic-bezier(.22, 1, .36, 1); }
+
+/* Keyframes ----------------------------------------------------------------------------------- */
+@keyframes fx-travel-y { from { transform: translateY(0); } to { transform: translateY(100%); } }
+@keyframes fx-ping {
+  0% { border-color: rgb(var(--fx-pipe-rgb)); box-shadow: 0 0 0 0 rgb(var(--fx-pipe-rgb) / .5), 0 0 16px rgb(var(--fx-pipe-rgb) / .45); }
+  22%, 100% { box-shadow: 0 0 0 12px rgb(var(--fx-pipe-rgb) / 0), 0 0 0 rgb(var(--fx-pipe-rgb) / 0); }
+}
+@keyframes fx-rise {
+  from { opacity: 0; transform: translateY(18px); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes fx-shimmer { to { background-position: 100% 0; } }
+@keyframes fx-drift-a { to { transform: translate(14vw, 10vh) scale(1.15); } }
+@keyframes fx-drift-b { to { transform: translate(-12vw, 14vh) scale(.9); } }
+@keyframes fx-marquee { to { transform: translateX(-50%); } }
+@keyframes fx-unhide { to { visibility: visible; } }
+
+/* Visitors who prefer less motion get the static design. */
+@media (prefers-reduced-motion: reduce) {
+  .fx-pipe-lane { display: none; }
+  .fx-pipe-dot, .fx-reveal, .accent-word, .fx-aurora span { animation: none; }
+  .fx-chart { transition-duration: 0s; transition-delay: 0s; }
+  .fx-hidden { opacity: 1; transform: none; filter: none; }
+  [data-fx-split] .fx-w { opacity: 1; transform: none; filter: none; transition: none; }
+  .fx-marquee-track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
+}

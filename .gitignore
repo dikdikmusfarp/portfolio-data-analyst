@@ -1,0 +1,6 @@
+# Local only: personal resume files are never pushed
+resume/
+
+# Original phone photos: not used by the site and may carry GPS location
+*.heic
+*.HEIC

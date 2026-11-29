@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Illustration: a data chain from price mapping to the P&amp;L, a bridge chart that explains the gap by cause, and a receipt (no real data)</title>
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#08080b" flood-opacity="0.06"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#fff1f2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Lineage chain: price map, POS, payment, ledger, P&L -->
+  <rect x="40" y="40" width="1120" height="120" rx="18" fill="#fff" stroke="#e5e5eb" filter="url(#sh)"/>
+  <g stroke="#c7d2fe" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round">
+    <line x1="230" y1="100" x2="300" y2="100"/><line x1="450" y1="100" x2="520" y2="100"/><line x1="670" y1="100" x2="740" y2="100"/><line x1="890" y1="100" x2="960" y2="100"/>
+  </g>
+  <g>
+    <rect x="80" y="72" width="150" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe"/><circle cx="110" cy="100" r="12" fill="#6366f1"/><rect x="132" y="94" width="78" height="12" rx="6" fill="#a5b4fc"/>
+    <rect x="300" y="72" width="150" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe"/><circle cx="330" cy="100" r="12" fill="#6366f1"/><rect x="352" y="94" width="78" height="12" rx="6" fill="#a5b4fc"/>
+    <rect x="520" y="72" width="150" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe"/><circle cx="550" cy="100" r="12" fill="#6366f1"/><rect x="572" y="94" width="78" height="12" rx="6" fill="#a5b4fc"/>
+    <rect x="740" y="72" width="150" height="56" rx="14" fill="#eef2ff" stroke="#c7d2fe"/><circle cx="770" cy="100" r="12" fill="#6366f1"/><rect x="792" y="94" width="78" height="12" rx="6" fill="#a5b4fc"/>
+    <rect x="960" y="72" width="160" height="56" rx="14" fill="#4f46e5"/><circle cx="990" cy="100" r="12" fill="#fff"/><rect x="1012" y="94" width="86" height="12" rx="6" fill="#c7d2fe"/>
+  </g>
+
+  <!-- Bridge chart: sales report to P&L, each step a cause -->
+  <rect x="40" y="185" width="760" height="450" rx="18" fill="#fff" stroke="#e5e5eb" filter="url(#sh)"/>
+  <rect x="68" y="213" width="200" height="14" rx="7" fill="#26262e"/>
+  <line x1="80" y1="590" x2="770" y2="590" stroke="#e5e5eb" stroke-width="3"/>
+  <rect x="100" y="270" width="90" height="320" rx="8" fill="#6366f1"/>
+  <g stroke="#a3a3b2" stroke-width="2" stroke-dasharray="5 5">
+    <line x1="190" y1="270" x2="215" y2="270"/><line x1="305" y1="318" x2="330" y2="318"/><line x1="420" y1="348" x2="445" y2="348"/><line x1="535" y1="368" x2="560" y2="368"/>
+  </g>
+  <rect x="215" y="270" width="90" height="48" rx="8" fill="#fb7185"/>
+  <rect x="330" y="318" width="90" height="30" rx="8" fill="#f59e0b"/>
+  <rect x="445" y="348" width="90" height="20" rx="8" fill="#06b6d4"/>
+  <rect x="560" y="368" width="90" height="12" rx="6" fill="#a394ff"/>
+  <rect x="675" y="380" width="90" height="210" rx="8" fill="#4f46e5"/>
+  <circle cx="720" cy="335" r="20" fill="#10b981"/>
+  <path d="M711 335l6 6 12-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Receipt with the line that explains the difference -->
+  <path d="M850 185 H1130 V600 l-20 14 -20 -14 -20 14 -20 -14 -20 14 -20 -14 -20 14 -20 -14 -20 14 -20 -14 -20 14 -20 -14 -20 14 -20 -14 -20 14 Z" fill="#fff" stroke="#e5e5eb" filter="url(#sh)"/>
+  <rect x="890" y="225" width="200" height="14" rx="7" fill="#26262e"/>
+  <rect x="925" y="252" width="130" height="8" rx="4" fill="#d0d0d9"/>
+  <g fill="#e5e5eb">
+    <rect x="885" y="300" width="130" height="10" rx="5"/><rect x="1045" y="300" width="50" height="10" rx="5"/>
+    <rect x="885" y="335" width="110" height="10" rx="5"/><rect x="1045" y="335" width="50" height="10" rx="5"/>
+    <rect x="885" y="370" width="140" height="10" rx="5"/><rect x="1045" y="370" width="50" height="10" rx="5"/>
+  </g>
+  <rect x="872" y="398" width="236" height="40" rx="10" fill="#ffe4e6"/>
+  <rect x="885" y="413" width="120" height="10" rx="5" fill="#fb7185"/><rect x="1045" y="413" width="50" height="10" rx="5" fill="#fb7185"/>
+  <line x1="885" y1="470" x2="1095" y2="470" stroke="#d0d0d9" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="885" y="495" width="90" height="14" rx="7" fill="#26262e"/><rect x="1025" y="495" width="70" height="14" rx="7" fill="#26262e"/>
+  <rect x="885" y="530" width="70" height="10" rx="5" fill="#e5e5eb"/><rect x="1045" y="530" width="50" height="10" rx="5" fill="#e5e5eb"/>
+</svg>

@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects | Dikdik Musfar</title>
+    <meta name="description" content="23 projects by Dikdik Musfar across Banking, FMCG, and the Public Sector — from gold banking analytics to LLM-powered QSR operations intelligence and cost per menu reconciled to the ledger.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dikdikmusfarp.github.io/portfolio-data-analyst/projects.html">
+    <meta property="og:title" content="All Projects | Dikdik Musfar">
+    <meta property="og:description" content="23 projects across banking, FMCG and the public sector. Each one starts with a business problem and ends with a measured result.">
+    <meta property="og:image" content="https://dikdikmusfarp.github.io/portfolio-data-analyst/assets/images/profile/Dikdik.png">
+    <script>
+        // Apply the saved theme before first paint (default: dark)
+        document.documentElement.classList.add('js');
+        try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.remove('dark'); } catch (e) {}
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/motion.css">
+    <script src="assets/js/motion.js" defer></script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-300 antialiased selection:bg-accent-200 dark:selection:bg-accent-500/30 selection:text-accent-900 dark:selection:text-accent-200 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold text-slate-900 dark:text-white tracking-tight"><span data-fx-decode class="inline-block">Dikdik</span> <span data-fx-decode class="inline-block accent-word text-[1.15em]">Musfar</span></a>
+            <div class="flex items-center gap-3">
+                <!-- Desktop Nav -->
+                <div data-fx-nav class="relative hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
+                    <a data-fx-nav-item="index.html#about" href="index.html#about" class="px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">About</a>
+
+                    <!-- Projects Dropdown -->
+                    <div class="relative" id="nav-projects-wrapper">
+                        <button id="nav-projects-btn" data-fx-nav-item="projects.html" data-fx-nav-active class="flex items-center gap-1 px-3 py-1.5 rounded-lg text-accent-600 dark:text-accent-400 transition">
+                            Projects
+                            <svg class="w-3.5 h-3.5 mt-0.5 transition-transform duration-200" id="nav-projects-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div id="nav-projects-menu" class="hidden absolute top-full left-0 mt-2 w-44 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-lg dark:shadow-[0_8px_24px_rgba(0,0,0,0.4)] overflow-hidden z-50">
+                            <a href="index.html#projects" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition">Featured Projects</a>
+                            <a href="projects.html" class="nav-dropdown-link block px-4 py-2.5 text-sm font-semibold text-accent-600 dark:text-accent-400 bg-accent-50 dark:bg-accent-900/20 border-t border-slate-100 dark:border-slate-700">All Projects</a>
+                        </div>
+                    </div>
+
+                    <a data-fx-nav-item="index.html#skills" href="index.html#skills" class="px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">Skills</a>
+                    <a data-fx-nav-item="index.html#experience" href="index.html#experience" class="px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">Experience</a>
+
+                    <!-- More Dropdown -->
+                    <div class="relative" id="nav-more-wrapper">
+                        <button id="nav-more-btn" data-fx-nav-item="#certifications,#testimonials,#education,#social-impact" class="flex items-center gap-1 px-3 py-1.5 rounded-lg hover:text-accent-600 dark:hover:text-accent-400 transition">
+                            More
+                            <svg class="w-3.5 h-3.5 mt-0.5 transition-transform duration-200" id="nav-more-chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div id="nav-more-menu" class="hidden absolute top-full right-0 mt-2 w-44 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-lg dark:shadow-[0_8px_24px_rgba(0,0,0,0.4)] overflow-hidden z-50">
+                            <a href="index.html#certifications" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition">Certifications</a>
+                            <a href="index.html#testimonials" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition border-t border-slate-100 dark:border-slate-700">Testimonials</a>
+                            <a href="index.html#social-impact" class="nav-dropdown-link block px-4 py-2.5 text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 hover:text-accent-600 dark:hover:text-accent-400 transition border-t border-slate-100 dark:border-slate-700">Social Impact</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" type="button" aria-label="Toggle light and dark mode" class="flex items-center gap-2 h-9 px-3 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-sm font-medium hover:ring-2 hover:ring-accent-500 dark:hover:ring-accent-400 transition">
+                    <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    <svg class="w-4 h-4 block dark:hidden text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+                    <span class="hidden sm:inline"><span class="dark:hidden">Dark Mode</span><span class="hidden dark:inline">Light Mode</span></span>
+                </button>
+                <!-- Mobile Hamburger -->
+                <button id="mobile-menu-btn" class="md:hidden flex items-center justify-center w-9 h-9 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                    <svg id="hamburger-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    <svg id="close-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-1">
+                <a href="index.html#about" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">About</a>
+                <a href="index.html#projects" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Featured Projects</a>
+                <a href="projects.html" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-accent-600 dark:text-accent-400 bg-accent-50 dark:bg-accent-900/20">All Projects</a>
+                <a href="index.html#skills" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Skills</a>
+                <a href="index.html#experience" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Experience</a>
+                <div class="border-t border-slate-100 dark:border-slate-800 my-1"></div>
+                <a href="index.html#certifications" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Certifications</a>
+                <a href="index.html#testimonials" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Testimonials</a>
+                <a href="index.html#social-impact" class="mobile-nav-link px-4 py-2.5 rounded-lg text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-accent-600 dark:hover:text-accent-400 transition">Social Impact</a>
+                <div class="border-t border-slate-200 dark:border-slate-800 mt-2 pt-3 flex gap-3">
+                    <a href="mailto:dikdikmusfar@gmail.com" class="flex-1 text-center px-4 py-2.5 bg-accent-600 dark:bg-accent-500 text-white dark:text-slate-900 text-sm font-bold rounded-lg hover:bg-accent-700 dark:hover:bg-accent-400 transition">Email Me</a>
+                    <a href="index.html" class="flex-1 text-center px-4 py-2.5 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-white text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 transition">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-12 px-4 bg-slate-50 dark:bg-slate-900">
+        <div class="max-w-6xl mx-auto">
+            <a href="index.html" class="inline-flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400 hover:text-accent-600 dark:hover:text-accent-400 transition mb-6">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Back to Portfolio
+            </a>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-4">All <span class="accent-word">Projects</span></h1>
+            <p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl">23 projects across banking, FMCG and the public sector. Each one starts with a business problem and ends with a measured result.</p>
+            <p class="mt-5 inline-flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-full px-3 py-1"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg> Dashboard previews are blurred, newer projects use illustrations, and results are shown as relative changes only, to protect confidential company data.</p>
+            <div class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter projects by industry">
+                <button type="button" class="fx-filter is-active" data-fx-filter="all" aria-pressed="true">All <small>23</small></button>
+                <button type="button" class="fx-filter" data-fx-filter="banking" aria-pressed="false">Banking <small>06</small></button>
+                <button type="button" class="fx-filter" data-fx-filter="fmcg" aria-pressed="false">FMCG <small>16</small></button>
+                <button type="button" class="fx-filter" data-fx-filter="public" aria-pressed="false">Public Sector <small>01</small></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Projects Grid -->
+    <section class="py-12 px-4 bg-white dark:bg-slate-900/50"><div class="max-w-6xl mx-auto">
+            <div data-fx-spot-group class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project 1: Bullion Bank Analytics -->
+                <div data-fx-cat="banking" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden">
+                    <!-- Project Image -->
+                    <div class="h-48 bg-gradient-to-br from-amber-100 to-yellow-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden">
+                        <img loading="lazy" src="assets/images/projects/project-bullion.jpg" alt="Bullion Bank Analytics Dashboard" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Bullion Bank Analytics</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Commissioned by top management with a two-month deadline and no prior reference. I delivered Indonesia's first gold banking analytics dashboard: every gold product, customer segments and the strongest prospects, on one page.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"One page that answers every executive question about gold. No more digging through separate reports."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Big Data</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Branch Performance Hub -->
+                <div data-fx-cat="banking" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-branch-hub.jpg" alt="Branch Performance Hub" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Branch Performance Hub</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Branches used to pull their own reports and kept hitting system limits. I centralised branch performance into one stable hub that 1,000 branches nationwide can open any time, with no requests and no waiting.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"1,000 branches, one source of data. No waiting for emails, no asking around."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Hadoop</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Empowering MSME Growth -->
+                <div data-fx-cat="banking" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-msme.jpg" alt="Empowering MSME Growth" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Empowering MSME Growth</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">MSME data was collected by hand and structured differently everywhere. I replaced that process with one dashboard, which surfaced growth opportunities the team could not see before.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Good data isn't just about accuracy. It's about who ends up being helped because of it."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Impala</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Data Strategy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Smart Agent Tracking -->
+                <div data-fx-cat="banking" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-smart-agent.jpg" alt="Smart Agent Tracking" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Smart Agent Tracking</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Field agents are the frontline of the business, yet their contribution was hard to measure. I made agent performance visible end to end and gave leadership the evidence it needed to justify further investment.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"If the contribution isn't measured, it won't be valued the way it deserves."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">SQL</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Automotive Insights -->
+                <div data-fx-cat="banking" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-automotive.jpg" alt="Automotive Insights" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Automotive Insights</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Combined third-party and internal data to automate daily loan-application reporting, so the team makes strategy calls on today's numbers instead of waiting for manual recaps.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"When internal and external data connect, the team can move faster than the competition."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Data Integration</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">KPI Tracking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Timely Payroll Assurance -->
+                <div data-fx-cat="banking" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-payroll.jpg" alt="Timely Payroll Assurance" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Timely Payroll Assurance</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Late payroll transfers cost customer trust fast. I built monitoring that flags transaction anomalies early, so the team resolves them before they turn into complaints.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"A problem you can't see is a problem you can't fix. This dashboard makes the invisible visible."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">CTE SQL</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Real Time Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: Teacher Distribution Analytics -->
+                <div data-fx-cat="public" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-teacher.jpg" alt="Teacher Distribution Analytics" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Teacher Distribution Analytics</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Teacher distribution across West Java was planned by hand and open to bias. I built the platform, used by 4,500 schools, that automates the analysis and gives the government a clear, defensible basis for fair allocation.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Data can be a tool for fairness, as long as the intent behind it is right."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Laravel</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Vue js</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: Full Self Order Rollout -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-fso.jpg" alt="Full Self Order Rollout" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Full Self Order Rollout</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Measured a digital self-ordering pilot with a structured pre/post comparison across outlets. The sales uplift it proved became the basis for leadership's decision to roll it out nationally.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Digitalization is a method, not a goal. The data is what proves whether it's actually working."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Azure DevOps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9: Daily Sales Performance -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-daily-sales.jpg" alt="Daily Sales Performance" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Daily Sales Performance</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Replaced manual spreadsheet recaps with one interactive dashboard: the single source of truth for daily sales, from head office to outlet managers.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"No more waiting for recap emails. The data is already there, just open it."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Azure DevOps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 10: Weekly Sales Performance Pulse -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-weekly-pulse.jpg" alt="Weekly Sales Performance Pulse" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Weekly Sales Performance Pulse</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">A near real-time weekly view with early warnings per outlet segment, so leadership acts on small signals before they become big problems.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"A full week of data, compressed into one page that you can act on immediately."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Azure DevOps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 11: Nabati Product DNA Design System -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <!-- Project Image -->
+                    <div class="bg-gradient-to-br from-accent-100 to-indigo-200 dark:from-slate-700 dark:to-slate-600 relative flex items-center justify-center p-4">
+                        <img loading="lazy" src="assets/images/projects/dna-system.jpg" alt="Nabati Product DNA Design System" class="w-full h-auto object-contain group-hover:scale-105 transition duration-500 rounded-md shadow-sm" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Nabati Product DNA Design System</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Nabati's first BI design system, built on my own initiative during probation. Themes, templates and formatting rules follow the product identity, cutting development time by 30% and visual revision requests by 50%.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Small, consistent improvements leave a legacy that outlasts any single project."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Design System</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 12: Market Innovation Intelligence -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gradient-to-br from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-market-intel.jpg" alt="Market Innovation Intelligence" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">Market Innovation Intelligence</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Rebuilt market data modelling with CTEs and a star schema. The new model survives source changes and is 80% more efficient to maintain than the old one.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"The strongest architecture isn't the most complex one. It's the one most ready for change."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Airflow</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">dbt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 13: RKI KPI Ops -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(16,185,129,0.25)] hover:border-emerald-400 dark:hover:border-emerald-500/50 group overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-emerald-100 to-teal-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-rki-kpi-ops.jpg" alt="RKI KPI Ops" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-emerald-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg> LLM-Powered</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors duration-300">RKI KPI Ops</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Three earlier projects merged into one QSR operations platform. An LLM compares every KPI across outlets and periods and writes the insight, and a PDF reaches every manager, from CEO to outlet, each morning.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Every morning, every manager already knows what happened yesterday and what to do today."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">LLM</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">PDF Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 14: Sentinel P&L -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(244,63,94,0.2)] hover:border-rose-400 dark:hover:border-rose-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gradient-to-br from-rose-100 to-red-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-sentinel.jpg" alt="Sentinel P&L" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-rose-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg> Cross-Team Collab</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors duration-300">Sentinel — Profit &amp; Loss</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Real-time P&amp;L cost anomaly detection, built with Finance, where an LLM writes a specific action for every anomaly. I later validated it line by line against Finance's own P&amp;L and explained every difference.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Catching a cost anomaly early is the difference between a correction and a crisis."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">LLM</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Anomaly Detection</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 15: Purchase Price Variance (PPV) -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(139,92,246,0.2)] hover:border-violet-400 dark:hover:border-violet-500/50 group overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gradient-to-br from-violet-100 to-purple-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-ppv.jpg" alt="Purchase Price Variance" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-violet-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg> Procurement Intelligence</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors duration-300">Purchase Price Variance (PPV)</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Raw material price shifts used to be spotted too late to act on. This dashboard tracks variance for every material, flags significant moves early and projects the cost impact forward. In Nov 2026 I backfilled the year from the warehouse with a one-command monthly run, cross-checked against the manual file.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Knowing a price moved is useful. Knowing before it hits your budget is what actually matters."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Anomaly Detection</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Forecasting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 16: Segment P&L Automation -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(6,182,212,0.2)] hover:border-cyan-400 dark:hover:border-cyan-500/50 group overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-cyan-100 to-sky-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-segment-pnl.svg" alt="Illustration of a P&amp;L dashboard with a waterfall chart and reconciliation checks" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-cyan-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg> End-to-End Build</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors duration-300">Segment P&amp;L Automation</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Month-end P&amp;L by channel, brand and category took about a week of spreadsheet work. I rebuilt it as an automated pipeline and self-service dashboard: daily ERP loads, validated finance uploads, and every line reconciled to the trial balance on each refresh. Expected turnaround: a few hours instead of a week once the data is complete.</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Speed gets a dashboard opened. Reconciliation is what gets its numbers trusted."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">dbt</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Airflow</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 17: COGS per Menu Engine -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(20,184,166,0.2)] hover:border-teal-400 dark:hover:border-teal-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gradient-to-br from-teal-100 to-cyan-200 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-cogs-per-menu.svg" alt="Illustration of a cost per menu engine: daily recipe, daily prices and items sold, reconciled to ERP actuals" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-teal-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg> Finance-Grade</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors duration-300">COGS per Menu Engine</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Food cost was tracked as one monthly P&amp;L line, but pricing and menu decisions need it per item. I built a daily cost engine: the recipe valid on the day of sale, times that day's material price, times items sold per channel, with every material reconciled back to ERP actuals. Live for two countries, with a dashboard that explains margin moves and projects the current month.</p>
+                        <p class="mb-4 self-start text-xs font-semibold text-teal-700 dark:text-teal-300 bg-teal-50 dark:bg-teal-900/20 border border-teal-200 dark:border-teal-500/30 rounded-lg px-2.5 py-1">Gap to ERP actuals per material: 17.5% → 1.1%</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"A cost figure nobody can reconcile is just an opinion."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">dbt</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Airflow</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Reconciliation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 18: Sales-to-P&L Bridge -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(99,102,241,0.2)] hover:border-indigo-400 dark:hover:border-indigo-500/50 group overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gradient-to-br from-indigo-100 to-rose-100 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-sales-pnl-bridge.svg" alt="Illustration of a sales-to-P&amp;L bridge: data chain, gap explained by cause, and a receipt" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-indigo-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg> Root Cause</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors duration-300">Sales-to-P&amp;L Bridge</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Two official sales figures, one from Commercial and one from Finance, did not match. I traced the full chain from menu price mapping through POS, payments and the general ledger to the P&amp;L, per outlet, per day and down to single receipts, and classified every difference by cause. Executives get a one-page summary; analysts get the receipt-level detail.</p>
+                        <p class="mb-4 self-start text-xs font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-900/20 border border-indigo-200 dark:border-indigo-500/30 rounded-lg px-2.5 py-1">Unexplained sales gap: fully explained</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Two teams stop debating a number once they can both see the same receipt."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">SQL</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Data Lineage</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">HTML/JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 19: Menu Engineering & Promo Impact -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(245,158,11,0.2)] hover:border-amber-400 dark:hover:border-amber-500/50 group overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-amber-100 to-orange-100 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-menu-promo.svg" alt="Illustration of a menu engineering matrix, promo impact against a baseline, and menu pairings" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-amber-500/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg> Causal Analysis</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors duration-300">Menu Engineering &amp; Promo Impact</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Promo results are easy to overstate when you only count the promo menus. I measure them against same-weekday baselines with holidays excluded, net out cannibalisation of similar menus and the payday-weekend effect, and report the net impact as a range. The method grew into a five-view dashboard: menu map, promo impact, pairing, new-menu ramp-up and price suggestions based on measured elasticity.</p>
+                        <p class="mb-4 self-start text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-500/30 rounded-lg px-2.5 py-1">Headline uplift → net impact with an honest range</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"A promo's real result is what remains after you subtract what would have sold anyway."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Python</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">SQL</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Causal Inference</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Menu Engineering</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 20: Vendor Price Intelligence -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(34,197,94,0.2)] hover:border-green-400 dark:hover:border-green-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gradient-to-br from-green-100 to-violet-100 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-vendor-price.svg" alt="Illustration of vendor prices compared per region with the cheapest vendor marked" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-green-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/></svg> Procurement</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors duration-300">Vendor Price Intelligence</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Vendor mix and purchase prices per material were scattered across purchase documents. I modelled every goods receipt by vendor, plant and day in the warehouse, tied it out to stock movements, and built a dashboard showing the cheapest vendor per region, price changes over time and the potential saving per material, with an Excel export in the format Finance already uses.</p>
+                        <p class="mb-4 self-start text-xs font-semibold text-green-700 dark:text-green-300 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-500/30 rounded-lg px-2.5 py-1">Goods-receipt tie-out to stock movements: 2.9% gap → 0%</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Savings hide in the comparison nobody had time to make."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">dbt</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Python</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">HTML/JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 21: Kitchen Yield Monitor -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(249,115,22,0.2)] hover:border-orange-400 dark:hover:border-orange-500/50 group overflow-hidden" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gradient-to-br from-yellow-100 to-emerald-100 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-kitchen-yield.svg" alt="Illustration of kitchen yield monitoring: oil recovery gauge, rice portions per outlet and a recipe change timeline" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-orange-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/></svg> Operations</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors duration-300">Kitchen Yield Monitor</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Frying oil and rice are two core kitchen inputs, yet their yield was only checked on request. I turned outlet stock counts into routine warehouse tables and built views for oil changes, used-oil recovery against usage, and actual rice portions per batch by outlet. The transaction data also pinned down the exact date a recipe change really took effect in the system.</p>
+                        <p class="mb-4 self-start text-xs font-semibold text-orange-700 dark:text-orange-300 bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-500/30 rounded-lg px-2.5 py-1">5 new per-outlet yield metrics</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"Yield is where small leaks quietly become big costs."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">dbt</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Python</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">HTML/JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 22: COMPASS Narrated Data Explainers -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(163,148,255,0.25)] hover:border-accent-400 dark:hover:border-accent-500/50 group overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-accent-100 to-cyan-100 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-compass-video.svg" alt="Illustration of a narrated dashboard explainer video with an owl guide, subtitles and a privacy gate" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-accent-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg> Data Storytelling</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-accent-600 dark:group-hover:text-accent-400 transition-colors duration-300">COMPASS: Narrated Data Explainers</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Dashboards only help if people know how to read them. I built a pipeline that turns dashboard screenshots and a script into short narrated videos with an AI voice, an owl guide, subtitles and normalised audio. A privacy gate blocks every figure and name from the text sent to the online voice service, so numbers only ever appear on screen.</p>
+                        <p class="mb-4 self-start text-xs font-semibold text-accent-700 dark:text-accent-300 bg-accent-50 dark:bg-accent-900/20 border border-accent-200 dark:border-accent-500/30 rounded-lg px-2.5 py-1">25+ videos, from finance onboarding to data-entry guides</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"A two-minute video gets watched. A forty-page manual doesn't."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Python</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Playwright</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Whisper</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Privacy by Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 23: Warehouse Health & Data Catalogue -->
+                <div data-fx-cat="fmcg" class="project-card fx-spot opacity-0 translate-y-10 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col h-full transition-all duration-700 ease-out hover:-translate-y-3 hover:shadow-2xl dark:hover:shadow-[0_15px_30px_rgba(59,130,246,0.2)] hover:border-blue-400 dark:hover:border-blue-500/50 group overflow-hidden" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gradient-to-br from-blue-100 to-accent-100 dark:from-slate-700 dark:to-slate-600 relative overflow-hidden flex items-center justify-center">
+                        <img loading="lazy" src="assets/images/projects/project-data-catalogue.svg" alt="Illustration of data lineage, a health pulse and a table catalogue with job schedules" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.classList.add('hidden')">
+                        <div class="absolute top-3 left-3">
+                            <span class="px-2 py-0.5 bg-blue-600/90 text-white text-xs font-bold rounded-full inline-flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg> Data Reliability</span>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent pointer-events-none"></div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-300">Warehouse Health &amp; Data Catalogue</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 flex-grow transition-colors duration-300">Being a team's data partner also means being its first line of data quality. I generated a catalogue of 270+ warehouse tables with job schedule and source, built straight from Redshift, dbt and Airflow metadata so it can be regenerated instead of maintained by hand, and traced data gaps to root cause so they get fixed upstream: missing loads, stale tables and models that had drifted apart.</p>
+                        <p class="mb-4 self-start text-xs font-semibold text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-500/30 rounded-lg px-2.5 py-1">Missing audit records restored: 100%</p>
+                        <div class="mb-4">
+                            <div class="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-2 transition-colors duration-300">Key Takeaway</div>
+                            <p class="text-sm text-slate-700 dark:text-slate-300 font-medium italic transition-colors duration-300">"The best dashboard fix is the one made upstream."</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-200 dark:border-slate-700 transition-colors duration-300">
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">dbt</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Airflow</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Redshift</span>
+                            <span class="text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-accent-700 dark:text-accent-300 px-2 py-1 rounded transition-colors duration-300">Data Quality</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div></section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-100 dark:bg-slate-950 py-10 text-center border-t border-slate-200 dark:border-slate-800 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col items-center gap-4">
+            <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-500 dark:text-slate-500">
+                <a href="mailto:dikdikmusfar@gmail.com" class="hover:text-accent-600 dark:hover:text-accent-400 transition">dikdikmusfar@gmail.com</a>
+                <span class="hidden sm:inline">·</span>
+                <a href="https://www.linkedin.com/in/dikdikmusfar/" target="_blank" class="hover:text-accent-600 dark:hover:text-accent-400 transition">linkedin.com/in/dikdikmusfar</a>
+                <span class="hidden sm:inline">·</span>
+                <span>Bandung, Indonesia</span>
+            </div>
+            <p class="text-slate-400 dark:text-slate-600 text-xs">© 2026 Dikdik Musfar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Dropdown Nav (Projects & More)
+        function setupDropdown(wrapperId, btnId, menuId, chevronId) {
+            const wrapper = document.getElementById(wrapperId);
+            const btn = document.getElementById(btnId);
+            const menu = document.getElementById(menuId);
+            const chevron = document.getElementById(chevronId);
+            if (!btn || !menu) return;
+
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isOpen = !menu.classList.contains('hidden');
+                document.querySelectorAll('.nav-dropdown-menu').forEach(m => m.classList.add('hidden'));
+                document.querySelectorAll('.nav-chevron').forEach(c => c.classList.remove('rotate-180'));
+                if (!isOpen) {
+                    menu.classList.remove('hidden');
+                    chevron.classList.add('rotate-180');
+                }
+            });
+
+            menu.querySelectorAll('.nav-dropdown-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                    chevron.classList.remove('rotate-180');
+                });
+            });
+        }
+
+        setupDropdown('nav-projects-wrapper', 'nav-projects-btn', 'nav-projects-menu', 'nav-projects-chevron');
+        setupDropdown('nav-more-wrapper', 'nav-more-btn', 'nav-more-menu', 'nav-more-chevron');
+
+        document.getElementById('nav-projects-menu').classList.add('nav-dropdown-menu');
+        document.getElementById('nav-more-menu').classList.add('nav-dropdown-menu');
+        document.getElementById('nav-projects-chevron').classList.add('nav-chevron');
+        document.getElementById('nav-more-chevron').classList.add('nav-chevron');
+
+        document.addEventListener('click', () => {
+            document.querySelectorAll('.nav-dropdown-menu').forEach(m => m.classList.add('hidden'));
+            document.querySelectorAll('.nav-chevron').forEach(c => c.classList.remove('rotate-180'));
+        });
+
+        // Theme (Dark/Light): icon and label switch via CSS; the choice is remembered across pages.
+        // Where the browser supports it, the new theme spreads out in a circle from the toggle.
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        themeToggleBtn.addEventListener('click', () => {
+            const apply = () => {
+                const isDark = htmlElement.classList.toggle('dark');
+                try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (e) {}
+            };
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!document.startViewTransition || reduce) { apply(); return; }
+            const r = themeToggleBtn.getBoundingClientRect();
+            const x = r.left + r.width / 2;
+            const y = r.top + r.height / 2;
+            const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+            htmlElement.classList.add('theme-vt');
+            const vt = document.startViewTransition(apply);
+            vt.ready.then(() => htmlElement.animate(
+                { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+                { duration: 700, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', pseudoElement: '::view-transition-new(root)' }
+            )).catch(() => {});
+            vt.finished.finally(() => htmlElement.classList.remove('theme-vt'));
+        });
+
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const hamburgerIcon = document.getElementById('hamburger-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', isOpen);
+            hamburgerIcon.classList.toggle('hidden', !isOpen);
+            closeIcon.classList.toggle('hidden', isOpen);
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                hamburgerIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            });
+        });
+
+        // Intersection Observer for project card scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const projectObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const projectCards = document.querySelectorAll('.project-card');
+            projectCards.forEach(card => {
+                projectObserver.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

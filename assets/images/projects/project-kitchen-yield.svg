@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Illustration: frying oil and used-oil recovery gauge, rice portions per batch by outlet, and a recipe change on a timeline (no real data)</title>
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#08080b" flood-opacity="0.06"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fefce8"/>
+      <stop offset="1" stop-color="#ecfdf5"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcd34d"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Oil: droplet + recovery gauge -->
+  <rect x="40" y="40" width="360" height="595" rx="18" fill="#fff" stroke="#e5e5eb" filter="url(#sh)"/>
+  <rect x="66" y="68" width="130" height="14" rx="7" fill="#26262e"/>
+  <path d="M220 120 C 220 120, 150 205, 150 255 a70 70 0 0 0 140 0 C 290 205, 220 120, 220 120 Z" fill="url(#oil)"/>
+  <path d="M190 255 a30 30 0 0 0 24 30" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+  <path d="M90 520 a130 130 0 0 1 260 0" fill="none" stroke="#f2f2f5" stroke-width="26" stroke-linecap="round"/>
+  <path d="M90 520 a130 130 0 0 1 210 -102" fill="none" stroke="#10b981" stroke-width="26" stroke-linecap="round"/>
+  <line x1="220" y1="520" x2="285" y2="440" stroke="#26262e" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="220" cy="520" r="12" fill="#26262e"/>
+  <rect x="150" y="570" width="140" height="12" rx="6" fill="#d0d0d9"/>
+
+  <!-- Rice: portions per batch by outlet, against the recipe line -->
+  <rect x="420" y="40" width="740" height="345" rx="18" fill="#fff" stroke="#e5e5eb" filter="url(#sh)"/>
+  <rect x="446" y="68" width="170" height="14" rx="7" fill="#26262e"/>
+  <path d="M1060 70 h70 a6 6 0 0 1 6 6 c0 26 -20 44 -41 44 s-41 -18 -41 -44 a6 6 0 0 1 6 -6 z" fill="#f2f2f5"/>
+  <circle cx="1080" cy="64" r="8" fill="#fff" stroke="#e5e5eb" stroke-width="2"/><circle cx="1098" cy="60" r="8" fill="#fff" stroke="#e5e5eb" stroke-width="2"/><circle cx="1114" cy="66" r="8" fill="#fff" stroke="#e5e5eb" stroke-width="2"/>
+  <line x1="450" y1="200" x2="1130" y2="200" stroke="#059669" stroke-width="3" stroke-dasharray="10 8"/>
+  <g>
+    <rect x="470" y="210" width="44" height="145" rx="6" fill="#a7f3d0"/>
+    <rect x="534" y="190" width="44" height="165" rx="6" fill="#34d399"/>
+    <rect x="598" y="230" width="44" height="125" rx="6" fill="#a7f3d0"/>
+    <rect x="662" y="196" width="44" height="159" rx="6" fill="#34d399"/>
+    <rect x="726" y="250" width="44" height="105" rx="6" fill="#fbbf24"/>
+    <rect x="790" y="205" width="44" height="150" rx="6" fill="#a7f3d0"/>
+    <rect x="854" y="186" width="44" height="169" rx="6" fill="#34d399"/>
+    <rect x="918" y="215" width="44" height="140" rx="6" fill="#a7f3d0"/>
+    <rect x="982" y="262" width="44" height="93" rx="6" fill="#fbbf24"/>
+    <rect x="1046" y="200" width="44" height="155" rx="6" fill="#34d399"/>
+  </g>
+
+  <!-- Timeline: the recipe change and when it really took effect -->
+  <rect x="420" y="410" width="740" height="225" rx="18" fill="#fff" stroke="#e5e5eb" filter="url(#sh)"/>
+  <rect x="446" y="438" width="150" height="14" rx="7" fill="#26262e"/>
+  <path d="M460 570 H760 V515 H1120" fill="none" stroke="#059669" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="760" y1="480" x2="760" y2="605" stroke="#f59e0b" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="760" cy="480" r="13" fill="#f59e0b"/>
+  <path d="M754 480l4 4 8-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e5e5eb"><rect x="460" y="598" width="60" height="8" rx="4"/><rect x="620" y="598" width="60" height="8" rx="4"/><rect x="840" y="598" width="60" height="8" rx="4"/><rect x="1000" y="598" width="60" height="8" rx="4"/></g>
+</svg>
